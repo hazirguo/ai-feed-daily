@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-29 09:58",
+  "updated_at": "2026-11-29 21:57",
   "days": [
     {
       "date": "2026-11-29",
       "weekday": "周日",
       "items": [
+        {
+          "id": "c08ebe6e",
+          "kicker": "复职之后国会接棒",
+          "category": "AI政策",
+          "title": "黄仁勋下周赴国会接受质询",
+          "body": "黄仁勋将于12月1日[接受众议院三个委员会的闭门质询](https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496)。参议院银行委员会的公开听证会在12月3日，焦点是英伟达芯片的大规模走私问题。",
+          "stats": [],
+          "source_url": "https://www.channelnewsasia.com/world/jensen-huang-nvidia-us-congress-scrutiny-6590496",
+          "image": "assets/2026-11-29/c08ebe6e.jpg"
+        },
         {
           "id": "68ef5b66",
           "kicker": "算力与蒸馏双收紧",
