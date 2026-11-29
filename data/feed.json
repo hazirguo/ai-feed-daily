@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-28 21:55",
+  "updated_at": "2026-11-29 09:58",
   "days": [
+    {
+      "date": "2026-11-29",
+      "weekday": "周日",
+      "items": [
+        {
+          "id": "68ef5b66",
+          "kicker": "算力与蒸馏双收紧",
+          "category": "AI模型",
+          "title": "智谱 GLM-5.5 或推迟到 2027 年一季度",
+          "body": "[路透社援引知情人士称](https://www.facebook.com/Drawpie/posts/pfbid037o2osDe5CdMYxupS4reU3zKXfPysmeapY4hf1VB1Bw54FJwoXcghJFLFFcnMddQfl)，智谱原定本月发布的约 3 万亿参数 GLM-5.5 可能推迟到 2027 年一季度或更晚。月之暗面内部估计，失去海外租用算力后，大版本发布间隔会从约六个月拉长到 12 个月以上。",
+          "stats": [],
+          "source_url": "https://www.facebook.com/Drawpie/posts/pfbid037o2osDe5CdMYxupS4reU3zKXfPysmeapY4hf1VB1Bw54FJwoXcghJFLFFcnMddQfl",
+          "image": "assets/2026-11-29/68ef5b66.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "weekday": "周六",
