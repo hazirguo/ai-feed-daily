@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-30 05:57",
+  "updated_at": "2026-11-30 07:57",
   "days": [
     {
       "date": "2026-11-30",
       "weekday": "周一",
       "items": [
+        {
+          "id": "e6e0650b",
+          "kicker": "双双到期",
+          "category": "AI模型",
+          "title": "Claude Sonnet 4.5 与 Agent Builder 今天同时退役",
+          "body": "对 [Claude Sonnet 4.5](http://ainewsway.com/news/claude-sonnet-4-5-agent-builder-shut-down) 的调用在退役之后会返回 404。Agent Builder 的工作流可以导出为 Agents SDK 代码。",
+          "stats": [
+            {
+              "label": "替代模型",
+              "value": "Claude Sonnet 5.5"
+            },
+            {
+              "label": "12月1日",
+              "value": "gpt-image-1-mini 等退役"
+            }
+          ],
+          "source_url": "http://ainewsway.com/news/claude-sonnet-4-5-agent-builder-shut-down",
+          "image": "assets/2026-11-30/e6e0650b.webp"
+        },
         {
           "id": "77c34395",
           "kicker": "关机键失灵",
