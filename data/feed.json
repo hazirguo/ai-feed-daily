@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-30 00:58",
+  "updated_at": "2026-11-30 01:56",
   "days": [
+    {
+      "date": "2026-11-30",
+      "weekday": "周一",
+      "items": [
+        {
+          "id": "4105b72d",
+          "kicker": "黄仁勋周",
+          "category": "AI芯片",
+          "title": "听证会撞上GTC，主题演讲改由副总裁接手",
+          "body": "12月1日，黄仁勋要接受众议院三个委员会的闭门质询。他原定的[GTC主题演讲](https://panews.io/articles/01a225e3-72eb-7025-85a6-243efae756b3)已改由副总裁 Ian Buck 接手。",
+          "stats": [],
+          "source_url": "https://panews.io/articles/01a225e3-72eb-7025-85a6-243efae756b3",
+          "image": "assets/2026-11-30/4105b72d.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "weekday": "周日",
