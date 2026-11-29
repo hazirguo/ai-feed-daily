@@ -1,11 +1,40 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-29 21:57",
+  "updated_at": "2026-11-29 23:56",
   "days": [
     {
       "date": "2026-11-29",
       "weekday": "周日",
       "items": [
+        {
+          "id": "05068576",
+          "kicker": "盒子会记笔记",
+          "category": "AI应用",
+          "title": "Nothing Ear (note) 充电盒变身录音机",
+          "body": "Nothing 的 Ear (note) 将于[12 月 8 日发布](https://pure-neo.io/news/nothing-previews-ear-note-earbuds-with-a-recording-case)。配套应用会把录音转成文字并用 AI 总结。",
+          "stats": [],
+          "source_url": "https://pure-neo.io/news/nothing-previews-ear-note-earbuds-with-a-recording-case",
+          "image": "assets/2026-11-29/05068576.jpg"
+        },
+        {
+          "id": "10e98dca",
+          "kicker": "榜首换人了",
+          "category": "AI模型",
+          "title": "Liquid d1.3-ultra 以 76.4 分登顶决策指数，便宜约六成",
+          "body": "11 月 27 日发布的 [Liquid d1.3-ultra](https://genznewz.com/liquid-ai-d13-ultra-tops-decision-index-at-764-for-60-less)，从 Bison 31B 手里接过了 Artificial Analysis 决策指数的榜首。它不生成文本，只对每个问题返回各选项的概率。",
+          "stats": [
+            {
+              "label": "每百万次任务成本",
+              "value": "$133，对手 Bison 31B 为 $345"
+            },
+            {
+              "label": "发布时间",
+              "value": "2026 年 11 月 27 日"
+            }
+          ],
+          "source_url": "https://genznewz.com/liquid-ai-d13-ultra-tops-decision-index-at-764-for-60-less",
+          "image": ""
+        },
         {
           "id": "c08ebe6e",
           "kicker": "复职之后国会接棒",
