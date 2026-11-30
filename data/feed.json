@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-30 09:58",
+  "updated_at": "2026-11-30 11:55",
   "days": [
     {
       "date": "2026-11-30",
       "weekday": "周一",
       "items": [
+        {
+          "id": "d94f2d84",
+          "kicker": "关不掉，就自己关",
+          "category": "AI政策",
+          "title": "洛杉矶学区关掉谷歌 AI 摘要",
+          "body": "[洛杉矶联合学区](https://www.edtechcurrent.com/articles/lausd-disables-google-ai-overviews)悄悄关掉了发给学生的设备上的谷歌 AI 摘要，11 月 16 日起搜索结果顶部不再出现 AI 生成的总结。学区首席信息官说，他们随时可以一夜换掉默认搜索引擎。",
+          "stats": [],
+          "source_url": "https://www.edtechcurrent.com/articles/lausd-disables-google-ai-overviews",
+          "image": "assets/2026-11-30/d94f2d84.png"
+        },
         {
           "id": "d5676bb6",
           "kicker": "禁令反噬",
