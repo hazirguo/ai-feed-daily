@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-30 13:55",
+  "updated_at": "2026-11-30 15:55",
   "days": [
     {
       "date": "2026-11-30",
       "weekday": "周一",
       "items": [
+        {
+          "id": "66a09728",
+          "kicker": "跳票之后再出发",
+          "category": "AI硬件",
+          "title": "Pico Space Pro 12月2日发布",
+          "body": "[字节跳动旗下 Pico](https://wisevoter.com/world/2026/11/30/pico-space-pro-launch-december-2026)将于 12 月 2 日 14:30 在北京直播发布 Space Pro，价格仍未公布。京东预约窗口定在 12 月 2 日至 17 日。",
+          "stats": [
+            {
+              "label": "显示",
+              "value": "近 4000 PPI"
+            },
+            {
+              "label": "延迟",
+              "value": "12 毫秒"
+            }
+          ],
+          "source_url": "https://wisevoter.com/world/2026/11/30/pico-space-pro-launch-december-2026",
+          "image": "assets/2026-11-30/66a09728.jpg"
+        },
         {
           "id": "04bb6500",
           "kicker": "瘦身派上场",
