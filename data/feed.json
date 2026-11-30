@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-30 07:57",
+  "updated_at": "2026-11-30 09:58",
   "days": [
     {
       "date": "2026-11-30",
       "weekday": "周一",
       "items": [
+        {
+          "id": "d5676bb6",
+          "kicker": "禁令反噬",
+          "category": "AI芯片",
+          "title": "英伟达 GPU 十天内涌入转售市场",
+          "body": "[B300 每小时租金](https://vertexagency.in/blog/us-chip-rule-ten-days-nvidia-gpus-resale-market)一个月内跌约 7%，至 7.19 美元。11 月 26 日 CNBC 报道，芯片卖家告诉租算力的云厂商，只要租给中国企业就断供，比英伟达此前只禁租出一半以上的口径更严。",
+          "stats": [],
+          "source_url": "https://vertexagency.in/blog/us-chip-rule-ten-days-nvidia-gpus-resale-market",
+          "image": "assets/2026-11-30/d5676bb6.jpg"
+        },
         {
           "id": "e6e0650b",
           "kicker": "双双到期",
