@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-01 09:57",
+  "updated_at": "2026-12-01 21:55",
   "days": [
     {
       "date": "2026-12-01",
       "weekday": "周二",
       "items": [
+        {
+          "id": "0cb8c4f9",
+          "kicker": "文件里多了个同事",
+          "category": "AI应用",
+          "title": "AWS Quick 以 AI 文档表格幻灯片对标微软谷歌",
+          "body": "智能体可以在文件内[留下跟踪修改](https://www.gadgets360.com/apps/news/amazon-aws-quick-docs-sheets-slides-productivity-tools-launch-availability-12400450?from=app)。Quick Docs 将于 2026 年 12 月进入客户预览。",
+          "stats": [],
+          "source_url": "https://www.gadgets360.com/apps/news/amazon-aws-quick-docs-sheets-slides-productivity-tools-launch-availability-12400450?from=app",
+          "image": ""
+        },
         {
           "id": "f429a39e",
           "kicker": "主动踩刹车",
