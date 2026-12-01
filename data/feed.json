@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-11-30 19:57",
+  "updated_at": "2026-12-01 09:57",
   "days": [
+    {
+      "date": "2026-12-01",
+      "weekday": "周二",
+      "items": [
+        {
+          "id": "f429a39e",
+          "kicker": "主动踩刹车",
+          "category": "AI模型",
+          "title": "Anthropic 推迟下一代模型预训练至少六周",
+          "body": "[Anthropic](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/) 说这次推迟并非源于任何安全事故，而是为了加固模型权重防护与对齐质量。与此同时，它将试行 14 天等待期，新训练出的前沿模型要过两周才能用于研发下一代模型。",
+          "stats": [],
+          "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "image": "assets/2026-12-01/f429a39e.webp"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "weekday": "周一",
