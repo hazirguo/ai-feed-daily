@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-02 09:56",
+  "updated_at": "2026-12-02 11:57",
   "days": [
     {
       "date": "2026-12-02",
       "weekday": "周三",
       "items": [
+        {
+          "id": "82392d72",
+          "kicker": "送模型，卖速度",
+          "category": "AI模型",
+          "title": "亚马逊推出开源模型 Ergo 与 Trainium3SR 推理系统",
+          "body": "[亚马逊发布了开源权重模型 Ergo](https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/)，权重已上架 Hugging Face。在 Trainium3SR 系统上，它的输出速度可达每秒 2,200 个 token。",
+          "stats": [
+            {
+              "label": "Bedrock 输入价",
+              "value": "$1 / 百万 token"
+            },
+            {
+              "label": "Bedrock 输出价",
+              "value": "$3 / 百万 token"
+            }
+          ],
+          "source_url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
+          "image": "assets/2026-12-02/82392d72.jpg"
+        },
         {
           "id": "a92d31a5",
           "kicker": "管制反噬",
