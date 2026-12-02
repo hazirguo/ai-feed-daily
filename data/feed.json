@@ -1,11 +1,26 @@
 {
  "site": "Muse 动态日报",
- "updated_at": "2026-12-02 15:57",
+ "updated_at": "2026-12-02 17:56",
  "days": [
   {
    "date": "2026-12-02",
    "weekday": "周三",
    "items": [
+    {
+     "id": "00ac4423",
+     "kicker": "今日生效",
+     "category": "AI政策",
+     "title": "欧盟 AI 法案今起禁非自愿私密影像，旧生成工具须打标",
+     "body": "[欧盟 AI 法案](https://businessnews.com.my/eu-ai-act-nudifier-ban-ai-marking-deadline/)从今天起禁止生成非自愿私密影像与儿童性虐待内容的 AI 系统。2026 年 8 月 2 日前上市的生成式 AI 工具，从今天起也要让输出带上可机读的 AI 生成标记。",
+     "stats": [
+      {
+       "label": "禁令违规罚款上限",
+       "value": "3500 万欧元或全球年营业额 7%"
+      }
+     ],
+     "source_url": "https://businessnews.com.my/eu-ai-act-nudifier-ban-ai-marking-deadline/",
+     "image": "assets/2026-12-02/00ac4423.jpg"
+    },
     {
      "id": "ae45bcf5",
      "kicker": "留历史，拒训练",
