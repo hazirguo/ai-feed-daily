@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-02 11:57",
+  "updated_at": "2026-12-02 13:56",
   "days": [
     {
       "date": "2026-12-02",
       "weekday": "周三",
       "items": [
+        {
+          "id": "945e268c",
+          "kicker": "管制落到预算上",
+          "category": "AI芯片",
+          "title": "腾讯阿里字节跳动将英伟达预算转向国产芯片",
+          "body": "腾讯明年原计划至少花300亿元购买英伟达芯片，现考虑[把其中至多一半转给国内供应商](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/)。三家最终转多少还没定，要等美国新规的执法力度明朗。",
+          "stats": [],
+          "source_url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+          "image": "assets/2026-12-02/945e268c.jpg"
+        },
         {
           "id": "82392d72",
           "kicker": "送模型，卖速度",
