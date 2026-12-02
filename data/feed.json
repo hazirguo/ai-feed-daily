@@ -1,7 +1,28 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-01 21:55",
+  "updated_at": "2026-12-02 09:56",
   "days": [
+    {
+      "date": "2026-12-02",
+      "weekday": "周三",
+      "items": [
+        {
+          "id": "a92d31a5",
+          "kicker": "管制反噬",
+          "category": "AI芯片",
+          "title": "美国芯片管制适得其反？华尔街预期中国自给加速",
+          "body": "[摩根大通](https://www.scmp.com/tech/tech-war/article/3376282/are-us-ai-chip-curbs-backfiring-banks-expect-chinas-self-reliance-push-speed)预计，国产芯片到2028年将满足中国约80%的AI基础设施需求，高于2025年的约40%。但该行也提醒，短期内各类AI硬件的供需缺口在25%到30%之间。",
+          "stats": [
+            {
+              "label": "国产AI芯片年供应",
+              "value": "2026年约200万枚 · 2027年约300万枚 · 2028年约500万枚"
+            }
+          ],
+          "source_url": "https://www.scmp.com/tech/tech-war/article/3376282/are-us-ai-chip-curbs-backfiring-banks-expect-chinas-self-reliance-push-speed",
+          "image": "assets/2026-12-02/a92d31a5.webp"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "weekday": "周二",
