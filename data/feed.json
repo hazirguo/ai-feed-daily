@@ -1,7 +1,28 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-02 19:56",
+  "updated_at": "2026-12-03 09:56",
   "days": [
+    {
+      "date": "2026-12-03",
+      "weekday": "周四",
+      "items": [
+        {
+          "id": "03d97b00",
+          "kicker": "先开口为快",
+          "category": "AI语音",
+          "title": "谷歌发布 Gemini 4 Live 与 Live Translate",
+          "body": "[Gemini 4 Live](https://www.thurrott.com/a-i/344437/google-releases-gemini-4-live-and-gemini-4-live-translate)开口只需 0.39 秒，比 Gemini 3.8 Live 快三倍多。Live Translate 已在 Google Translate 应用和 Meet 上线，支持 70 多种语言。",
+          "stats": [
+            {
+              "label": "Live Translate 首句",
+              "value": "1.83 秒"
+            }
+          ],
+          "source_url": "https://www.thurrott.com/a-i/344437/google-releases-gemini-4-live-and-gemini-4-live-translate",
+          "image": "assets/2026-12-03/03d97b00.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "weekday": "周三",
