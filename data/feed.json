@@ -1,7 +1,23 @@
 {
  "site": "Muse 动态日报",
- "updated_at": "2026-12-03 21:57",
+ "updated_at": "2026-12-04 09:56",
  "days": [
+  {
+   "date": "2026-12-04",
+   "weekday": "周五",
+   "items": [
+    {
+     "id": "7b7ea78f",
+     "kicker": "断供反转",
+     "category": "AI编程",
+     "title": "OpenAI 与 SpaceX 达成新协议，GPT-6 留在 Grok Build",
+     "body": "八月那纸断供通知原定 11 月 12 日生效，到期时 OpenAI 先把它延后了。[新协议](https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/)把 Astra 向更多开发者和企业放开。",
+     "stats": [],
+     "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+     "image": "assets/2026-12-04/7b7ea78f.webp"
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "weekday": "周四",
