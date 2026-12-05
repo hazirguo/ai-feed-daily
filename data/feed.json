@@ -1,7 +1,32 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-04 21:56",
+  "updated_at": "2026-12-05 09:57",
   "days": [
+    {
+      "date": "2026-12-05",
+      "weekday": "周六",
+      "items": [
+        {
+          "id": "d262cd7f",
+          "kicker": "按任务选模型",
+          "category": "AI模型",
+          "title": "Claude Fable 5.2 领跑 12 月智能体榜，GPT-6 Astra 排第六",
+          "body": "[Shanti Select 的 12 月 AI 榜单](https://www.instagram.com/reel/Dgi8jVuhJzg/)里，Claude Fable 5.2 在智能体榜上排第一，GPT-6 Astra 只排第六。它按任务分榜，聊天写作的第一换成了 Gemini 4 Carbon。",
+          "stats": [
+            {
+              "label": "发布账号关注者",
+              "value": "160"
+            },
+            {
+              "label": "智能体指数日期",
+              "value": "2026-11-22"
+            }
+          ],
+          "source_url": "https://www.instagram.com/reel/Dgi8jVuhJzg/",
+          "image": "assets/2026-12-05/d262cd7f.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "weekday": "周五",
