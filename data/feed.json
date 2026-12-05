@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-05 09:57",
+  "updated_at": "2026-12-05 22:55",
   "days": [
     {
       "date": "2026-12-05",
       "weekday": "周六",
       "items": [
+        {
+          "id": "df5b9dbf",
+          "kicker": "攻防都提速了",
+          "category": "AI安全",
+          "title": "疑似中国黑客用 AI 攻入 CIA 和 FBI 系统",
+          "body": "[《纽约时报》援引美国官员报道](https://gulfnews.com/amp/story/world%2Famericas%2Fchina-linked-hackers-used-ai-to-breach-us-government-agencies-reports-1.500771999)，疑似与中国有关的黑客用 AI 工具 ARTEX 攻入了 CIA、FBI 和美国农业部的系统。FBI 在 11 月 13 日的警报中说，这类攻击有时不到三小时就能拿到特权访问。",
+          "stats": [],
+          "source_url": "https://gulfnews.com/amp/story/world%2Famericas%2Fchina-linked-hackers-used-ai-to-breach-us-government-agencies-reports-1.500771999",
+          "image": ""
+        },
         {
           "id": "d262cd7f",
           "kicker": "按任务选模型",
