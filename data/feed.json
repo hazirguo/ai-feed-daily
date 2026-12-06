@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-06 09:58",
+  "updated_at": "2026-12-06 21:56",
   "days": [
     {
       "date": "2026-12-06",
       "weekday": "周日",
       "items": [
+        {
+          "id": "ba302451",
+          "kicker": "加密换代提速",
+          "category": "AI安全",
+          "title": "OpenAI、Anthropic 把后量子迁移提前到 2027 上半年",
+          "body": "OpenAI 与 Anthropic 在 12 月 5 日的[联合声明](https://www.moneycontrol.com/artificial-intelligence/openai-anthropic-accelerate-post-quantum-shift-to-h1-2027-after-cryptographic-discoveries-article-14096900.html/amp)中说，两家研究人员在测试未发布模型时，各自发现了部分互联网密码学中的弱点。两家公司因此把自身系统迁移到后量子密码学的时间提前到 2027 年上半年，关键系统还要更早完成。",
+          "stats": [],
+          "source_url": "https://www.moneycontrol.com/artificial-intelligence/openai-anthropic-accelerate-post-quantum-shift-to-h1-2027-after-cryptographic-discoveries-article-14096900.html/amp",
+          "image": "assets/2026-12-06/ba302451.jpg"
+        },
         {
           "id": "5b448991",
           "kicker": "内控失守",
