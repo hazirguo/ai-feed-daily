@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-05 22:55",
+  "updated_at": "2026-12-06 09:58",
   "days": [
+    {
+      "date": "2026-12-06",
+      "weekday": "周日",
+      "items": [
+        {
+          "id": "5b448991",
+          "kicker": "内控失守",
+          "category": "AI芯片",
+          "title": "英伟达推迟季报，内控现重大缺陷",
+          "body": "董事会审计委员会认定，2026财年年报及2027财年一、二季报中关于内部控制的结论已不能再被依赖。英伟达[计划在12月9日前补交第三季度季报](https://biz.chosun.com/en/en-it/2026/12/06/HN2XMPJFTVHPDMEGLBEIUPNYZA/)。",
+          "stats": [],
+          "source_url": "https://biz.chosun.com/en/en-it/2026/12/06/HN2XMPJFTVHPDMEGLBEIUPNYZA/",
+          "image": "assets/2026-12-06/5b448991.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "weekday": "周六",
