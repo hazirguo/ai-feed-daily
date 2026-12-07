@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-07 09:56",
+  "updated_at": "2026-12-07 21:57",
   "days": [
     {
       "date": "2026-12-07",
       "weekday": "周一",
       "items": [
+        {
+          "id": "a452f142",
+          "kicker": "暂停有个前提",
+          "category": "AI安全",
+          "title": "Amodei称美国只有中国加入才应暂停AI开发",
+          "body": "Amodei在X上说，这类全球暂停成事的可能性“非常低”，但仍值得一试。[他认为更现实的路径是全球放缓](https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/)，为安全与对齐研究争取至少一到两年时间。",
+          "stats": [],
+          "source_url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
+          "image": "assets/2026-12-07/a452f142.jpg"
+        },
         {
           "id": "c8b31224",
           "kicker": "算力不够架构来凑",
