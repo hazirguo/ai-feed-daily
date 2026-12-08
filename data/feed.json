@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-07 21:57",
+  "updated_at": "2026-12-08 09:56",
   "days": [
+    {
+      "date": "2026-12-08",
+      "weekday": "周二",
+      "items": [
+        {
+          "id": "0b8ae185",
+          "kicker": "截止日先到了",
+          "category": "AI应用",
+          "title": "Gemini 学生免费一年，12月31日截止兑换",
+          "body": "[Google 学生页](https://gemini.google/students/)写明，符合条件的美国大学生可免费使用 1 年 Google AI Pro。免费期结束后如不取消，将按每月 19.99 美元自动收费。",
+          "stats": [],
+          "source_url": "https://gemini.google/students/",
+          "image": "assets/2026-12-08/0b8ae185.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "weekday": "周一",
