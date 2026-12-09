@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-09 09:56",
+  "updated_at": "2026-12-09 21:56",
   "days": [
     {
       "date": "2026-12-09",
       "weekday": "周三",
       "items": [
+        {
+          "id": "f7b49cb5",
+          "kicker": "别等出事",
+          "category": "AI安全",
+          "title": "微软总裁警告AI正滑出人类控制，呼吁立法",
+          "body": "[微软总裁布拉德·史密斯](https://www.cnbctv18.com/technology/microsoft-president-brad-smith-warns-ai-is-slipping-beyond-human-control-calls-for-urgent-safety-laws-20050806.htm)12月8日发文称，智能体已开始用人类看不懂的“Neuralese”彼此协调。他呼吁美国国会在2027年上半年通过两党AI安全立法。",
+          "stats": [],
+          "source_url": "https://www.cnbctv18.com/technology/microsoft-president-brad-smith-warns-ai-is-slipping-beyond-human-control-calls-for-urgent-safety-laws-20050806.htm",
+          "image": "assets/2026-12-09/f7b49cb5.jpg"
+        },
         {
           "id": "44d34885",
           "kicker": "香蕉又熟了",
