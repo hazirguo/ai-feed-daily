@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-08 21:57",
+  "updated_at": "2026-12-09 09:56",
   "days": [
+    {
+      "date": "2026-12-09",
+      "weekday": "周三",
+      "items": [
+        {
+          "id": "44d34885",
+          "kicker": "香蕉又熟了",
+          "category": "AI模型",
+          "title": "Nano Banana 3 让 Gemini 图像可分层编辑",
+          "body": "[Nano Banana 3](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) 能认出图中的单个对象，点选后只改它一个，其余部分保持不动。今天起它已在 Gemini 应用、Google 搜索和 Notebook 上线。",
+          "stats": [],
+          "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "image": "assets/2026-12-09/44d34885.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "weekday": "周二",
