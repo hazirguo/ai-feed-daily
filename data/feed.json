@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-10 09:56",
+  "updated_at": "2026-12-11 03:56",
   "days": [
     {
       "date": "2026-12-10",
       "weekday": "周四",
       "items": [
+        {
+          "id": "c6b2e284",
+          "kicker": "不只卖芯片",
+          "category": "AI芯片",
+          "title": "美众议院本周或表决国防法案，Blackwell 芯片对华禁售 18 个月",
+          "body": "[三项芯片管制法案](https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/)以完全一致的措辞写进了众议院和参议院版本的国防授权法案。管制也不只针对实体出货，中国企业大规模远程使用海外先进 AI 芯片也要先取得许可。",
+          "stats": [],
+          "source_url": "https://www.trendforce.com/news/2026/12/10/news-u-s-ndaa-heads-for-house-vote-eyes-18-month-blackwell-ban-on-china-and-tighter-curbs-on-asml/",
+          "image": "assets/2026-12-10/c6b2e284.jpg"
+        },
         {
           "id": "dd1b852a",
           "kicker": "搜索换了主顾",
