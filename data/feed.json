@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-09 21:56",
+  "updated_at": "2026-12-10 09:56",
   "days": [
+    {
+      "date": "2026-12-10",
+      "weekday": "周四",
+      "items": [
+        {
+          "id": "dd1b852a",
+          "kicker": "搜索换了主顾",
+          "category": "AI公司",
+          "title": "Exa 估值 70 亿美元，七个月翻了三倍",
+          "body": "[Exa](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/) 宣布完成 5 亿美元 D 轮融资，由 Menlo Ventures 领投。Menlo 称其年经常性收入已突破 1 亿美元。",
+          "stats": [],
+          "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          "image": "assets/2026-12-10/dd1b852a.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "weekday": "周三",
