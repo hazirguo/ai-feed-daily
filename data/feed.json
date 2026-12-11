@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-11 10:56",
+  "updated_at": "2026-12-12 06:57",
   "days": [
     {
       "date": "2026-12-11",
       "weekday": "周五",
       "items": [
+        {
+          "id": "5cb10433",
+          "kicker": "所有权不放手",
+          "category": "AI芯片",
+          "title": "英伟达防走私新招，或成全球 AI 算力守门人",
+          "body": "黄仁勋 12 月 10 日在众议院情报委员会听证会上提出，[英伟达将保留向海外区域云服务商提供的整机系统的所有权](https://www.business-standard.com/world-news/nvidia-s-anti-smuggling-push-could-make-it-world-s-ai-computing-gatekeeper-126121100150_1.html)，以防芯片被转运至中国。新规即日起先用于 Vera Rubin 系统，区域云服务商须披露最终用户。",
+          "stats": [],
+          "source_url": "https://www.business-standard.com/world-news/nvidia-s-anti-smuggling-push-could-make-it-world-s-ai-computing-gatekeeper-126121100150_1.html",
+          "image": ""
+        },
         {
           "id": "3f74e0d0",
           "kicker": "戴上 Gemini",
