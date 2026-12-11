@@ -1,7 +1,32 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-11 03:56",
+  "updated_at": "2026-12-11 10:56",
   "days": [
+    {
+      "date": "2026-12-11",
+      "weekday": "周五",
+      "items": [
+        {
+          "id": "3f74e0d0",
+          "kicker": "戴上 Gemini",
+          "category": "AI设备",
+          "title": "谷歌智能眼镜开售，395 美元起",
+          "body": "[谷歌与三星合作的 Intelligent Eyewear](https://www.neowin.net/news/googles-intelligent-eyewear-is-now-available-for-sale-starting-at-395/)已在线开售，Warby Parker 款 395 美元起。摄像头、麦克风与 Gemini 都可以彻底关闭。",
+          "stats": [
+            {
+              "label": "摄像头",
+              "value": "1200 万像素"
+            },
+            {
+              "label": "续航",
+              "value": "最长 9 小时"
+            }
+          ],
+          "source_url": "https://www.neowin.net/news/googles-intelligent-eyewear-is-now-available-for-sale-starting-at-395/",
+          "image": "assets/2026-12-11/3f74e0d0.webp"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "weekday": "周四",
