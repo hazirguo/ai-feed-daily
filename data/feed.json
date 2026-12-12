@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-12 06:57",
+  "updated_at": "2026-12-12 10:56",
   "days": [
+    {
+      "date": "2026-12-12",
+      "weekday": "周六",
+      "items": [
+        {
+          "id": "4146c437",
+          "kicker": "分级放行",
+          "category": "AI模型",
+          "title": "MiniMax MIM 破解密码难题后有限开放",
+          "body": "[MiniMax 12 月 11 日起对内部模型 MIM 开放小范围测试](https://finance.biggo.com/news/db95b156-608e-49bd-b02b-f6fa878bb0ef)，只面向受信的研究机构、企业和研究者。在 TII McEliece 密码学挑战中，它解出了 55 个此前无公开解法的实例。",
+          "stats": [],
+          "source_url": "https://finance.biggo.com/news/db95b156-608e-49bd-b02b-f6fa878bb0ef",
+          "image": "assets/2026-12-12/4146c437.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "weekday": "周五",
