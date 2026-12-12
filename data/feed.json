@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-12 10:56",
+  "updated_at": "2026-12-13 05:57",
   "days": [
     {
       "date": "2026-12-12",
       "weekday": "周六",
       "items": [
+        {
+          "id": "8fece4cb",
+          "kicker": "一个入口",
+          "category": "AI基础设施",
+          "title": "SandBase 完成数百万美元种子轮，M4 沙箱测评胜 Opus 5.5",
+          "body": "[一个 SandBase API 密钥可接入 100 多个平台上的 2000 多个模型与 API](https://www.prnewswire.com/news-releases/sandbase-raises-multimillion-dollar-seed-round-tests-minimax-m4-across-1-000-sandboxes-in-24-hours-3d-blind-evaluation-win-over-opus-5-5-at-about-111-the-task-cost-302964591.html)。平台提供免费使用额度，付费调用按服务计费。",
+          "stats": [
+            {
+              "label": "并行沙箱",
+              "value": "1000 多个"
+            },
+            {
+              "label": "24 小时任务",
+              "value": "3100 多个"
+            }
+          ],
+          "source_url": "https://www.prnewswire.com/news-releases/sandbase-raises-multimillion-dollar-seed-round-tests-minimax-m4-across-1-000-sandboxes-in-24-hours-3d-blind-evaluation-win-over-opus-5-5-at-about-111-the-task-cost-302964591.html",
+          "image": "assets/2026-12-12/8fece4cb.jpg"
+        },
         {
           "id": "4146c437",
           "kicker": "分级放行",
