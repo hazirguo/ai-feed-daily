@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-13 05:57",
+  "updated_at": "2026-12-13 14:56",
   "days": [
+    {
+      "date": "2026-12-13",
+      "weekday": "周日",
+      "items": [
+        {
+          "id": "4fe9a01b",
+          "kicker": "瓶颈先上锁",
+          "category": "芯片管制",
+          "title": "美国将对四类量子与芯片技术实行全球出口许可",
+          "body": "[管制清单](https://www.narrowit.com/news/us-worldwide-export-licenses-quantum-chipmaking-technology-2026-12-12)锁定大型氦制冷系统、低温电子设计软件、超稳谐振腔，以及背面供电软件与技术。12月15日生效后，逐案审查成为出口前的默认一步。",
+          "stats": [],
+          "source_url": "https://www.narrowit.com/news/us-worldwide-export-licenses-quantum-chipmaking-technology-2026-12-12",
+          "image": "assets/2026-12-13/4fe9a01b.webp"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "weekday": "周六",
