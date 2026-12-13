@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-13 14:56",
+  "updated_at": "2026-12-14 07:57",
   "days": [
     {
       "date": "2026-12-13",
       "weekday": "周日",
       "items": [
+        {
+          "id": "1ce611fb",
+          "kicker": "天花板不是平均",
+          "category": "AI基础设施",
+          "title": "小红书开源让智能体调训练代码的 RedRSI-RL",
+          "body": "[RedRSI-RL](https://techprolonged.com/2026/12/xiaohongshu-opens-up-ai-agents-that-tune-model-training-code/) 让多个编码智能体并行改动后训练基础设施的不同部分，再把有希望的改动合并复测。团队自测的五组吞吐提升为 1.34 至 3.18 倍，最高值只来自一组负载。",
+          "stats": [],
+          "source_url": "https://techprolonged.com/2026/12/xiaohongshu-opens-up-ai-agents-that-tune-model-training-code/",
+          "image": "assets/2026-12-13/1ce611fb.webp"
+        },
         {
           "id": "4fe9a01b",
           "kicker": "瓶颈先上锁",
