@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-14 07:57",
+  "updated_at": "2026-12-15 05:57",
   "days": [
+    {
+      "date": "2026-12-14",
+      "weekday": "周一",
+      "items": [
+        {
+          "id": "b84704d2",
+          "kicker": "不用改调用名",
+          "category": "AI模型",
+          "title": "DeepSeek V4.1-Flash-1214 新增桌面操作与并行工具调用",
+          "body": "它的 API 模型名[仍是 deepseek-flash](https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/)，现有集成不用换名就能试新版。价格也没变，低峰时每百万输入 token 仍是 0.15 美元。",
+          "stats": [],
+          "source_url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+          "image": "assets/2026-12-14/b84704d2.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "weekday": "周日",
