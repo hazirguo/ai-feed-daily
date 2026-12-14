@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 05:57",
+  "updated_at": "2026-12-15 07:57",
   "days": [
     {
       "date": "2026-12-14",
       "weekday": "周一",
       "items": [
+        {
+          "id": "e1172b4b",
+          "kicker": "唯独一个没替补",
+          "category": "AI编程",
+          "title": "GitHub Copilot 12月14日下线六个模型",
+          "body": "[这轮下线](https://www.humai.blog/github-copilot-model-retirements-december-2026/)覆盖 Chat、内联编辑、Ask、Agent 与代码补全。五个模型已有指定替代，唯独 Kimi K3 的替代项仍写着待公布。",
+          "stats": [],
+          "source_url": "https://www.humai.blog/github-copilot-model-retirements-december-2026/",
+          "image": "assets/2026-12-14/e1172b4b.png"
+        },
         {
           "id": "b84704d2",
           "kicker": "不用改调用名",
