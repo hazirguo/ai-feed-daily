@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 12:56",
+  "updated_at": "2026-12-15 13:56",
   "days": [
     {
       "date": "2026-12-15",
       "weekday": "周二",
       "items": [
+        {
+          "id": "82a8173d",
+          "kicker": "后台有人干活",
+          "category": "AI应用",
+          "title": "Google 推出新的主动型 Gemini 智能体",
+          "body": "它12月14日起先在美国、加拿大、澳大利亚和韩国免费推出。后台网页任务跑在 [Agent Compute Engine 的专用硬件隔离虚拟机](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)里，沙箱隔离成了消费级智能体的默认底座。",
+          "stats": [],
+          "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "image": "assets/2026-12-15/82a8173d.png"
+        },
         {
           "id": "eb29c80a",
           "kicker": "不止芯片",
