@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 21:57",
+  "updated_at": "2026-12-15 23:56",
   "days": [
     {
       "date": "2026-12-15",
       "weekday": "周二",
       "items": [
+        {
+          "id": "6ca560be",
+          "kicker": "先进厂，再进家",
+          "category": "AI机器人",
+          "title": "赛力斯首款消费级四足机器人12月17日亮相",
+          "body": "赛力斯12月14日发布物理AI品牌AIROB，[首款消费级四足机器人定在12月17日发布](https://finance.sina.com.cn/tech/discovery/2026-12-15/doc-inkeermt2069346.shtml)。它的人形机器人已先进入重庆超级工厂，参与整车外观检查和底盘辅助检测。",
+          "stats": [],
+          "source_url": "https://finance.sina.com.cn/tech/discovery/2026-12-15/doc-inkeermt2069346.shtml",
+          "image": "assets/2026-12-15/6ca560be.jpg"
+        },
         {
           "id": "812affc5",
           "kicker": "先收货，后付款",
