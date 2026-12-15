@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 17:55",
+  "updated_at": "2026-12-15 19:56",
   "days": [
     {
       "date": "2026-12-15",
       "weekday": "周二",
       "items": [
+        {
+          "id": "367595e0",
+          "kicker": "快要付双倍",
+          "category": "AI模型",
+          "title": "MiniMax M4高速版API上线，输出超200 token/秒",
+          "body": "MiniMax-M4-Highspeed的[国内和海外API已同步开放](https://news.cnyes.com/news/id/6694005)，官方称它与标准版M4智能水平一致。国内按量计费为每百万token输入10元、输出40元，正好是标准版的两倍。",
+          "stats": [],
+          "source_url": "https://news.cnyes.com/news/id/6694005",
+          "image": ""
+        },
         {
           "id": "381c00ac",
           "kicker": "模拟点击撞墙",
