@@ -1,11 +1,41 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 14:57",
+  "updated_at": "2026-12-15 15:56",
   "days": [
     {
       "date": "2026-12-15",
       "weekday": "周二",
       "items": [
+        {
+          "id": "04804370",
+          "kicker": "包月还没来",
+          "category": "AI智驾",
+          "title": "特斯拉 FSD 订阅名单添了中国，国内尚未开通",
+          "body": "[特斯拉全球官网](https://auto.zol.com.cn/1284/12842702.html)已把中国列入 FSD 监督版订阅的开放地区名单。国内目前仍只有 6.4 万元一次性买断，没有按月付费。",
+          "stats": [
+            {
+              "label": "全球官网标注订阅价",
+              "value": "每月 99 美元"
+            }
+          ],
+          "source_url": "https://auto.zol.com.cn/1284/12842702.html",
+          "image": "assets/2026-12-15/04804370.jpg"
+        },
+        {
+          "id": "f3c121e4",
+          "kicker": "CPU 才是大头",
+          "category": "AI基础设施",
+          "title": "Cloudflare 与一家美国 AI 公司签下超 86 亿美元协议",
+          "body": "这笔七年协议里，[79 亿美元是 CPU 计算基础设施合同](https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company)。Cloudflare 估计，五年内智能体数量将以 1000 比 1 超过在线人类。",
+          "stats": [
+            {
+              "label": "增量资本开支",
+              "value": "约 23 亿美元"
+            }
+          ],
+          "source_url": "https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company",
+          "image": ""
+        },
         {
           "id": "509eb519",
           "kicker": "先试错再出片",
