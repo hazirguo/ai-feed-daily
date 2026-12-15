@@ -1,7 +1,42 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 07:57",
+  "updated_at": "2026-12-15 09:56",
   "days": [
+    {
+      "date": "2026-12-15",
+      "weekday": "周二",
+      "items": [
+        {
+          "id": "212f8ada",
+          "kicker": "旗舰补上了",
+          "category": "AI模型",
+          "title": "GPT-6.3 Astra 发布：编程更强，原生理解音视频，新增持久模式",
+          "body": "OpenAI 12月11日发布的这代旗舰已在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu 与 Enterprise 分批开放，API 调用名是 [gpt-6.3-astra](https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732)。Plus、Pro 与 Business 同档位用量提到 GPT-6.2 Astra 的 3 倍。",
+          "stats": [
+            {
+              "label": "API 输入",
+              "value": "$8 / 百万 token"
+            },
+            {
+              "label": "API 输出",
+              "value": "$40 / 百万 token"
+            }
+          ],
+          "source_url": "https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+          "image": "assets/2026-12-15/212f8ada.jpg"
+        },
+        {
+          "id": "203e95fe",
+          "kicker": "千问接进 Siri",
+          "category": "AI应用",
+          "title": "Apple 智能今日面向中国用户推出",
+          "body": "支持的 iPhone、iPad 和 Mac 升到 27.3 后，可在 Siri、写作工具和视觉智能中直接调用[阿里巴巴的千问](https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/)。这次上线的是首批核心功能，不包含 Siri AI。",
+          "stats": [],
+          "source_url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+          "image": "assets/2026-12-15/203e95fe.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "weekday": "周一",
