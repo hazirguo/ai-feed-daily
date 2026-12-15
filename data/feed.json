@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 09:56",
+  "updated_at": "2026-12-15 12:56",
   "days": [
     {
       "date": "2026-12-15",
       "weekday": "周二",
       "items": [
+        {
+          "id": "eb29c80a",
+          "kicker": "不止芯片",
+          "category": "AI政策",
+          "title": "霍利提出法案，拟禁止向中国出口 AI 技术",
+          "body": "12月14日提出的法案还拟禁止向中国 AI 提供[数据中心服务](https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/)等直接或间接支持。霍利称，导火索是英伟达向新加坡公司 Megaspeed 出售 AI 芯片，该公司被怀疑帮中国经第三国数据中心获得美国先进芯片。",
+          "stats": [],
+          "source_url": "https://www.hawley.senate.gov/hawley-introduces-legislation-to-bar-ai-exports-to-china/",
+          "image": "assets/2026-12-15/eb29c80a.jpg"
+        },
         {
           "id": "212f8ada",
           "kicker": "旗舰补上了",
