@@ -1,11 +1,140 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 13:56",
+  "updated_at": "2026-12-15 14:57",
   "days": [
     {
       "date": "2026-12-15",
       "weekday": "周二",
       "items": [
+        {
+          "id": "509eb519",
+          "kicker": "先试错再出片",
+          "category": "AI模型",
+          "title": "Kling 4.5 Preview 单次可生成45秒有声视频",
+          "body": "快手旗下可灵 AI 于12月14日晚发布这一预览版，12月11日刚启动超前内测，现向全球订阅用户开放网站使用并支持 MCP 与 CLI，API 只向部分企业客户和开发者开放，正式版与 API 全面开放时间均未公布，[TechNode](https://technode.global/2026/12/15/kuaishou-kling-4-5-preview-subscribers/)如此转述官方公告。官方口径下，文生视频与图生视频单次可生成3–45秒并同步对白、音乐和音效，提示词最长16,000 tokens，可一次写明镜头顺序、画面细节、角色动作与叙事节奏，Draft Mode 先以480p测试故事线、角色动作和运镜再生成1080p成品，对白新增18种语言，包括法语、阿拉伯语、意大利语和泰语，[网易文章](https://www.163.com/dy/article/LE5UJPTG05198NMR.html)亦有记载。",
+          "stats": [
+            {
+              "label": "Draft Mode",
+              "value": "480p样片 → 1080p成品"
+            },
+            {
+              "label": "国内会员优惠价（媒体报道）",
+              "value": "480p最低0.11元/秒，1080p最低0.57元/秒"
+            },
+            {
+              "label": "海外优惠价（媒体报道）",
+              "value": "480p最低0.014美元/秒，1080p 0.072美元/秒"
+            }
+          ],
+          "source_url": "https://technode.global/2026/12/15/kuaishou-kling-4-5-preview-subscribers/",
+          "image": "assets/2026-12-15/509eb519.jpg"
+        },
+        {
+          "id": "dd025a96",
+          "kicker": "边说边干活",
+          "category": "AI应用",
+          "title": "Skydive 让 ChatGPT 在 Mac 上实时操作桌面",
+          "body": "12月14日，OpenAI 在 ChatGPT Mac 桌面应用中推出 [Skydive](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/)：你用语音或文字下令，它靠桌面实时视频流看屏，跨应用点击、打字、导航，任务进行中还能随时改口纠正，底层是10月下旬公布的计算机操作模型 GPT-6.1 Terra，不是新旗舰模型。速度卖点全靠 OpenAI 自报数字撑着、未经独立验证，[开放范围又很窄](https://www.business-standard.com/technology/tech-news/openai-skydive-lets-chatgpt-operate-desktop-apps-in-real-time-how-it-works-126121500310_1.html)；同日 Google 的主动型 Gemini 智能体走免费、跨设备主动提醒路线，两家都在把助手推向你自己的设备和工作面。",
+          "stats": [
+            {
+              "label": "响应速度（OpenAI 口径）",
+              "value": "Default 快 17 倍 / Fastest 快 26 倍"
+            },
+            {
+              "label": "OSWorld 2.1 单任务（厂商自报）",
+              "value": "约 2 分钟 vs 约 11 分钟"
+            },
+            {
+              "label": "开放范围",
+              "value": "Pro（欧英瑞士外）+ Business Premium；Free/Go/Plus 不可用，Windows 无日期"
+            },
+            {
+              "label": "隐私口径",
+              "value": "屏幕图像、视频、音频不保存不训练，安全检查触发时例外"
+            }
+          ],
+          "source_url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+          "image": "assets/2026-12-15/dd025a96.jpg"
+        },
+        {
+          "id": "350e25e1",
+          "kicker": "合规的也停了",
+          "category": "芯片管制",
+          "title": "英伟达暂停向中国发运合规 AI 芯片",
+          "body": "[路透社 12 月 15 日援引两名知情人士](https://wtbx.com/2026/12/14/exclusive-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/)称，英伟达已通知中国客户，暂停发运四款符合美国出口管制的 AI 芯片，已点名的有 L20、RTX Pro 5000 和 RTX Pro 6000D。原定 12 月小批量发运的 RTX Pro 5500 也被取消，暂停原因与时长未说明，英伟达未即时回应置评请求。",
+          "stats": [
+            {
+              "label": "暂停覆盖产品",
+              "value": "4 款（已点名 3 款）"
+            },
+            {
+              "label": "RTX Pro 5500 订单",
+              "value": "超过 300 万张，总标价超过 350 亿美元"
+            },
+            {
+              "label": "中港总部客户营收",
+              "value": "110.5 亿美元（截至 2026-10-25 的季度）"
+            },
+            {
+              "label": "上年同期营收",
+              "value": "29.7 亿美元"
+            }
+          ],
+          "source_url": "https://wtbx.com/2026/12/14/exclusive-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/",
+          "image": "assets/2026-12-15/350e25e1.jpg"
+        },
+        {
+          "id": "71d5fea7",
+          "kicker": "不再逐张截图",
+          "category": "AI智能体",
+          "title": "Skydive 让 ChatGPT 实时看屏代操作 Mac",
+          "body": "OpenAI [12月14日在 ChatGPT macOS 应用推出的 Skydive](https://daily.juya.uk/issues/2026-12-15/)基于 GPT-6.1 Terra，用持续的桌面视频流和语音流取代逐次截图，你可让它在屏幕上标注指导，或经单独授权跨应用代为点击、输入。它正向欧洲经济区、英国和瑞士以外的 Pro 用户及全球 Business Premium 席位开放，Windows 版后续推出。",
+          "stats": [
+            {
+              "label": "响应速度（OpenAI 口径）",
+              "value": "Default 快 17 倍，Fastest 快 26 倍"
+            },
+            {
+              "label": "OSWorld 2.1 单任务（OpenAI 口径）",
+              "value": "约 11 分钟 → 约 2 分钟，准确率相近"
+            },
+            {
+              "label": "额度",
+              "value": "与 ChatGPT Work、Codex 共用；Pro 100 每周约 5 小时"
+            }
+          ],
+          "source_url": "https://daily.juya.uk/issues/2026-12-15/",
+          "image": "assets/2026-12-15/71d5fea7.png"
+        },
+        {
+          "id": "3ebb9d35",
+          "kicker": "边说边干活",
+          "category": "AI应用",
+          "title": "OpenAI 推出 Skydive，ChatGPT 在 Mac 上实时操作桌面",
+          "body": "12月14日（美国时间）上线的 [Skydive](https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/) 是 ChatGPT Mac 桌面端的新模式：你用语音或打字下指令，它看屏幕的实时视频流而非一张张截图，在你说话的同时跨应用点击、输入、导航文件并执行任务，也可中途改指令。底层模型是 GPT-6.1 Terra，OpenAI 将其定位为电脑操作模型；同日 Google 与 DeepSeek 也在推进智能体与电脑操作，竞争焦点正转向让 AI 直接动手。速度数字均为厂商口径：OpenAI 称默认速度比原有电脑操作快 17 倍、最快档达 26 倍，OSWorld 2.1 桌面任务平均约 2 分钟完成，原有方式约 11 分钟，同为 OpenAI 自测。首发面向英国、欧洲经济区、瑞士以外的 Pro 用户和全球 Business Premium 用户，Free、Go、Plus 暂不可用，Windows 版未公布日期；它消耗现有 ChatGPT 与 Codex 用量额度，OpenAI 估计默认速度下 Pro 100/200/500 每周约可用 5/10/25 小时。安全上，发消息、永久删除文件等关键动作前会暂停请你确认，移动鼠标可接管，连按两次 Esc 可停止。OpenAI 称不保存屏幕图像、视频与音频，也不用其训练，但安全检查触发时可能保留转录、动作记录与屏幕文字摘要；Skydive 来自 OpenAI 此前收购的 Mac AI 应用 Sky 团队。",
+          "stats": [
+            {
+              "label": "最快档（厂商口径）",
+              "value": "快 26 倍"
+            },
+            {
+              "label": "OSWorld 2.1 平均用时（厂商自测）",
+              "value": "约 2 分钟 vs 约 11 分钟"
+            }
+          ],
+          "source_url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+          "image": "assets/2026-12-15/3ebb9d35.jpg"
+        },
+        {
+          "id": "85d2fded",
+          "kicker": "产能是瓶颈",
+          "category": "AI芯片",
+          "title": "华为昇腾年出货超100万卡",
+          "body": "徐直军12月11日的演讲首次披露，[2026年昇腾发货量突破百万](https://news.qq.com/rain/a/20261213A0ALL300)，超出年初预期。供给仍跟不上需求，有云厂商称12月订的昇腾950DT要到2027年9月以后才能交付。",
+          "stats": [],
+          "source_url": "https://news.qq.com/rain/a/20261213A0ALL300",
+          "image": "assets/2026-12-15/85d2fded.jpg"
+        },
         {
           "id": "82a8173d",
           "kicker": "后台有人干活",
