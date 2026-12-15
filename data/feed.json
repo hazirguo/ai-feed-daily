@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 15:56",
+  "updated_at": "2026-12-15 17:55",
   "days": [
     {
       "date": "2026-12-15",
       "weekday": "周二",
       "items": [
+        {
+          "id": "381c00ac",
+          "kicker": "模拟点击撞墙",
+          "category": "AI智能体",
+          "title": "豆包手机下线系统级操控功能",
+          "body": "豆包手机助手12月14日22点[下线了系统级智能体服务](https://www.jiemian.com/article/15446364.html)，涉及努比亚M153和NaviX Ultra。今年10月公布的拒绝清单上，155款应用已明确不许智能体代操作，微信、淘宝和支付宝都在其中。",
+          "stats": [],
+          "source_url": "https://www.jiemian.com/article/15446364.html",
+          "image": "assets/2026-12-15/381c00ac.jpg"
+        },
         {
           "id": "04804370",
           "kicker": "包月还没来",
