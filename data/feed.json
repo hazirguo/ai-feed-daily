@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-15 19:56",
+  "updated_at": "2026-12-15 21:57",
   "days": [
     {
       "date": "2026-12-15",
       "weekday": "周二",
       "items": [
+        {
+          "id": "812affc5",
+          "kicker": "先收货，后付款",
+          "category": "AI芯片",
+          "title": "英伟达给亚马逊近一年时间付 AI 芯片款",
+          "body": "据《金融时报》12月15日报道，亚马逊拿到[364天账期](https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876)来支付数百亿美元的英伟达最先进 GPU。销售仍计入英伟达2026年收入，现金却可以晚近一年才到账。",
+          "stats": [
+            {
+              "label": "Meta 账期",
+              "value": "90 天"
+            },
+            {
+              "label": "英伟达平均回款",
+              "value": "51 天 → 64 天"
+            }
+          ],
+          "source_url": "https://www.channelnewsasia.com/business/nvidia-offers-amazon-up-year-pay-ai-chips-ft-reports-6716876",
+          "image": "assets/2026-12-15/812affc5.jpg"
+        },
         {
           "id": "367595e0",
           "kicker": "快要付双倍",
