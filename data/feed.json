@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-16 01:56",
+  "updated_at": "2026-12-16 09:56",
   "days": [
     {
       "date": "2026-12-16",
       "weekday": "周三",
       "items": [
+        {
+          "id": "cfac19c5",
+          "kicker": "省掉云项目",
+          "category": "AI编程",
+          "title": "Google Antigravity 现可用 Workspace 账号，无需建 Cloud 项目",
+          "body": "Workspace 账号现在能直接登录 Antigravity 桌面应用、agy 命令行和受支持的 IDE 扩展，[管理员不用先建 Google Cloud 项目并配置 IAM](https://nextgentip.com/guides/google-antigravity-workspace-accounts-no-cloud-setup)。Team Standard 年付为每人每月 20 美元，额度与 Google AI Pro 相当。",
+          "stats": [
+            {
+              "label": "Team Premium 年付",
+              "value": "100 美元/人/月"
+            },
+            {
+              "label": "按量预付",
+              "value": "无席位费"
+            }
+          ],
+          "source_url": "https://nextgentip.com/guides/google-antigravity-workspace-accounts-no-cloud-setup",
+          "image": "assets/2026-12-16/cfac19c5.jpg"
+        },
         {
           "id": "7b630bcb",
           "kicker": "便宜价到头了",
