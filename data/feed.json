@@ -1,11 +1,73 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-16 09:56",
+  "updated_at": "2026-12-16 13:57",
   "days": [
     {
       "date": "2026-12-16",
       "weekday": "周三",
       "items": [
+        {
+          "id": "b6f6f2d6",
+          "kicker": "智能体的判题器",
+          "category": "AI模型",
+          "title": "Gemini Decision 2 发布：一次前向返回选项概率",
+          "body": "Google DeepMind [12 月 15 日（美国当地时间）发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) Gemini Decision 2（模型 ID `gemini-decision-2`），它不逐 token 写文本，而是对是/否、多选或量表评分的固定选项一次返回概率，供工具选择、模型路由、策略检查与内容打分。现可经 Google AI Studio 的 Gemini Decisions API 使用并有免费层可原型验证，Gemini for business 为公开预览；数据行中的分数与延迟均为 Google 厂商自报，对比表由 Google 自选。",
+          "stats": [
+            {
+              "label": "Decision Index（厂商自报）",
+              "value": "79，并列第一（前代 66）"
+            },
+            {
+              "label": "端到端延迟（厂商自报）",
+              "value": "120–170 毫秒（前代 150–250 毫秒）"
+            },
+            {
+              "label": "定价（与前代相同）",
+              "value": "输入 0.10 美元/百万 token，输出 0 美元；共享输入每请求只计费一次"
+            },
+            {
+              "label": "上下文与输入",
+              "value": "256K token；文本、图像、音频、视频、PDF"
+            },
+            {
+              "label": "单请求问题上限",
+              "value": "1,000 个是/否、选择或评分问题"
+            }
+          ],
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "image": "assets/2026-12-16/b6f6f2d6.webp"
+        },
+        {
+          "id": "b9de6e7f",
+          "kicker": "Qwen4 架构预览",
+          "category": "AI模型",
+          "title": "约 180B 的 Qwen3.8 Flash Next 开源了",
+          "body": "阿里千问 12 月 15 日发布的这款开源权重多模态推理模型，是托管版 Qwen3.8 Flash 的底座，[Aiholics 引模型卡称](https://aiholics.com/qwen3-8-flash-next-openrouter-qwen4-preview/)它也是支撑 Qwen4 的架构的实验性预览，输入文本、图像和视频、输出文本，权重在 Hugging Face 以 qwen-community-1.0 许可证发布，商用前需看条款。据 Aiholics 报道，开源版不支持工具/函数调用但支持 JSON schema 结构化输出，[OpenRouter 上目前仅 Featherless 一家供应商提供](https://openrouter.ai/qwen/qwen3.8-flash-next)。",
+          "stats": [
+            {
+              "label": "总参数",
+              "value": "约 180B（核心 125B + n-gram 51B + 多 token 预测 4B）"
+            },
+            {
+              "label": "每 token 激活",
+              "value": "约 6B（MoE）"
+            },
+            {
+              "label": "上下文",
+              "value": "原生 262,144 token，可扩展至 1M；OpenRouter 上限 262K，最大补全 32,768 token"
+            },
+            {
+              "label": "OpenRouter 定价",
+              "value": "输入 0.15 / 输出 0.50 / 缓存读取 0.03 美元每百万 token"
+            },
+            {
+              "label": "厂商自报跑分（未经独立验证）",
+              "value": "SWE-bench Pro 62.5 · LiveCodeBench v6 91.9 · GPQA Diamond 91.7"
+            }
+          ],
+          "source_url": "https://aiholics.com/qwen3-8-flash-next-openrouter-qwen4-preview/",
+          "image": "assets/2026-12-16/b9de6e7f.jpg"
+        },
         {
           "id": "cfac19c5",
           "kicker": "省掉云项目",
