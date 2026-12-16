@@ -1,11 +1,34 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-16 13:57",
+  "updated_at": "2026-12-16 21:57",
   "days": [
     {
       "date": "2026-12-16",
       "weekday": "周三",
       "items": [
+        {
+          "id": "8c16899e",
+          "kicker": "七家一个生态",
+          "category": "AI芯片",
+          "title": "中国移动第二批超节点5.2万卡，单卡报价较首批低约10%",
+          "body": "[七家候选人全部是华为昇腾整机伙伴](https://www.c114.net.cn/module/159901.html)。30天的交货期摆在那里，这批算力显然要赶着上架投产。",
+          "stats": [
+            {
+              "label": "平均报价",
+              "value": "约266.47亿元"
+            },
+            {
+              "label": "单卡报价",
+              "value": "约51.09万元"
+            },
+            {
+              "label": "首批单卡",
+              "value": "约57万元"
+            }
+          ],
+          "source_url": "https://www.c114.net.cn/module/159901.html",
+          "image": "assets/2026-12-16/8c16899e.jpg"
+        },
         {
           "id": "b6f6f2d6",
           "kicker": "智能体的判题器",
