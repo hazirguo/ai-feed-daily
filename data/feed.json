@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 03:59",
+  "updated_at": "2026-12-18 05:57",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "0e069ddb",
+          "kicker": "一项目一间房",
+          "category": "AI沙箱",
+          "title": "Prison 把 AI 智能体关进按项目隔离的 micro-VM",
+          "body": "[Prison](https://github.com/gjazali/prison) 在 Linux 上以 Firecracker 为后端、macOS 上用 Virtualization.framework，为每个项目单独起一台 micro-VM。密钥侧它按主机签发受 X.509 nameConstraints 约束的 CA，不靠一张宽泛的 MITM 根 CA。",
+          "stats": [],
+          "source_url": "https://github.com/gjazali/prison",
+          "image": "assets/2026-12-18/0e069ddb.png"
+        },
         {
           "id": "de6e0f24",
           "kicker": "上限会动",
