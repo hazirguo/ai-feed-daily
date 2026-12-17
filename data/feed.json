@@ -1,11 +1,26 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-17 14:56",
+  "updated_at": "2026-12-17 15:57",
   "days": [
     {
       "date": "2026-12-17",
       "weekday": "周四",
       "items": [
+        {
+          "id": "ef1f5230",
+          "kicker": "一场戏演完",
+          "category": "AI视频",
+          "title": "Meta Muse Video 2 能一次生成30秒带对白片段",
+          "body": "董達達3C私塾（@dada3c.tw）今天实测的武侠对决切了六个镜头，[对白和音效都完整保留](https://www.threads.com/@dada3c.tw/post/DhCOvD7uWdv)。它的 API 按每秒0.08美元计价，生成这样一段约需2.40美元。",
+          "stats": [
+            {
+              "label": "分辨率",
+              "value": "720p"
+            }
+          ],
+          "source_url": "https://www.threads.com/@dada3c.tw/post/DhCOvD7uWdv",
+          "image": ""
+        },
         {
           "id": "9cb4570a",
           "kicker": "云上也管制",
