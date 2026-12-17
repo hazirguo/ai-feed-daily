@@ -1,11 +1,41 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-17 19:57",
+  "updated_at": "2026-12-17 23:56",
   "days": [
     {
       "date": "2026-12-17",
       "weekday": "周四",
       "items": [
+        {
+          "id": "8c8629fc",
+          "kicker": "进攻方转守",
+          "category": "AI安全",
+          "title": "Cognition 收购 Zellic 与自主安全系统 V12",
+          "body": "Cognition 称，[V12 曾全自主发现一个严重漏洞，拿下 250 万美元赏金](https://cognition.com/blog/zellic-joining-cognition)。V12 将为 Devin Security 提供能力，包括其中的 Devin Red Teaming。",
+          "stats": [],
+          "source_url": "https://cognition.com/blog/zellic-joining-cognition",
+          "image": "assets/2026-12-17/8c8629fc.jpg"
+        },
+        {
+          "id": "d5f9d30b",
+          "kicker": "德州五座厂",
+          "category": "AI芯片",
+          "title": "三星得州芯片投资增至1330亿美元，与台积电竞逐2纳米",
+          "body": "新增投资里约750亿美元将用于泰勒三座新厂，生产[HBM逻辑基底芯片并支持先进封装](https://www.koreaherald.com/article/10972847)。三星三季度全球代工收入份额只有5.4%，台积电是74%，产能先砸下去，订单还得自己抢。",
+          "stats": [],
+          "source_url": "https://www.koreaherald.com/article/10972847",
+          "image": "assets/2026-12-17/d5f9d30b.jpg"
+        },
+        {
+          "id": "9145caa6",
+          "kicker": "切换只剩一天",
+          "category": "AI模型",
+          "title": "Kimi 明晚下架 K3，上线仅 5 个月",
+          "body": "月之暗面已通知，Kimi App 和 Kimi Code 将于 12 月 18 日 20 点[下架 K3 及其 256K 版本](https://news.angeworld.cc/news/kimi-k3-5)。官方提醒提前把会话或配置切换到 K3.1 Pro，模型 ID 填 `k3.1-pro`。",
+          "stats": [],
+          "source_url": "https://news.angeworld.cc/news/kimi-k3-5",
+          "image": "assets/2026-12-17/9145caa6.jpg"
+        },
         {
           "id": "f302338d",
           "kicker": "桌面算力新标价",
