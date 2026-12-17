@@ -1,11 +1,34 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-17 17:57",
+  "updated_at": "2026-12-17 19:57",
   "days": [
     {
       "date": "2026-12-17",
       "weekday": "周四",
       "items": [
+        {
+          "id": "f302338d",
+          "kicker": "桌面算力新标价",
+          "category": "AI硬件",
+          "title": "七彩虹灵创 Mini Pro 发布，192GB 统一内存本地跑千亿大模型",
+          "body": "这块统一内存最高可划拨 160GB 作显存，[官方称单机能本地运行 3000 亿参数级大模型](https://news.mydrivers.com/1/1174/1174132.htm)。首发优惠持续到 12 月 22 日，192GB+4TB 版到手价 57999 元。",
+          "stats": [
+            {
+              "label": "官方定价",
+              "value": "59999 元"
+            },
+            {
+              "label": "内存带宽",
+              "value": "273GB/s"
+            },
+            {
+              "label": "体积",
+              "value": "3.79L"
+            }
+          ],
+          "source_url": "https://news.mydrivers.com/1/1174/1174132.htm",
+          "image": "assets/2026-12-17/f302338d.jpg"
+        },
         {
           "id": "bbab1228",
           "kicker": "缓存才是降价",
