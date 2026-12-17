@@ -1,11 +1,57 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-17 09:57",
+  "updated_at": "2026-12-17 13:57",
   "days": [
     {
       "date": "2026-12-17",
       "weekday": "周四",
       "items": [
+        {
+          "id": "ea5ecbe0",
+          "kicker": "只给审核过的防守方",
+          "category": "AI模型",
+          "title": "Google 发布网络安全模型 Gemini Titanium",
+          "body": "这款 12 月 16 日发布的模型不进 Gemini 应用和常规 Gemini API，只通过 Fairwind 计划新增的 Fairwind Beacon 层级，向经额外审查的关键基础设施运营商、盟国政府和授权安全测试与研究机构开放，[准入本身成了产品的一部分](https://www.thehindubusinessline.com/info-tech/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/article71825667.ece)。它[按七类攻防工作流训练](https://www.fonearena.com/blog/498900/google-gemini-titanium-features.html)：漏洞发现、漏洞利用验证、渗透测试、补丁修复、恶意软件逆向、安全运营辅助和 AI 红队，攻防同源正是准入收紧的理由。",
+          "stats": [
+            {
+              "label": "Chromium 未知漏洞（Google 自报）",
+              "value": "140 个"
+            },
+            {
+              "label": "48 小时早期测试（Google 自报）",
+              "value": "100+ 个零日"
+            },
+            {
+              "label": "API 价格（输入 / 输出）",
+              "value": "6 / 30 美元每百万 token"
+            }
+          ],
+          "source_url": "https://www.thehindubusinessline.com/info-tech/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/article71825667.ece",
+          "image": "assets/2026-12-17/ea5ecbe0.jpg"
+        },
+        {
+          "id": "55cb28ec",
+          "kicker": "不求赔款，求叫停",
+          "category": "AI政策",
+          "title": "四州起诉九家 AI 开发商",
+          "body": "12月16日，肯塔基、新罕布什尔、新墨西哥、罗德岛四州总检察长在罗德岛联邦地区法院[起诉 Anthropic、OpenAI、Meta、SpaceX、Google、阿里巴巴、DeepSeek、月之暗面与 Z.ai 九家公司](https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/)，不求金钱赔偿，要求在独立安全监督到位前禁止开发或发布可能造成大规模伤害的高风险模型；这是诉状主张与申请，法院尚未作出叫停决定。同日申请的初步禁令现阶段针对美国公司、中国四家尚待送达，诉状将开发高风险 AI 定性为「异常危险活动」，常用商业模型不在针对范围。",
+          "stats": [
+            {
+              "label": "起诉州",
+              "value": "4 州"
+            },
+            {
+              "label": "被告（美 5 中 4）",
+              "value": "9 家"
+            },
+            {
+              "label": "赔偿诉求",
+              "value": "0 美元"
+            }
+          ],
+          "source_url": "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/",
+          "image": "assets/2026-12-17/55cb28ec.jpg"
+        },
         {
           "id": "492d0c14",
           "kicker": "官方 crate 来了",
