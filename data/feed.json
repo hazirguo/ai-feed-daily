@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 01:56",
+  "updated_at": "2026-12-18 03:59",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "de6e0f24",
+          "kicker": "上限会动",
+          "category": "AI政策",
+          "title": "贝森特称美国对华 AI 芯片销售上限为英伟达 H200",
+          "body": "12月16日他在迈阿密表示，[这条上限会随英伟达和 AMD 推出新一代处理器而上移](https://www.channelnewsasia.com/world/us-caps-ai-chip-sales-china-nvidias-h200-level-says-treasury-secretary-6722821)。眼下英伟达连 H200 本身都已停供。",
+          "stats": [],
+          "source_url": "https://www.channelnewsasia.com/world/us-caps-ai-chip-sales-china-nvidias-h200-level-says-treasury-secretary-6722821",
+          "image": "assets/2026-12-18/de6e0f24.jpg"
+        },
         {
           "id": "95e8f10b",
           "kicker": "位置要加价",
