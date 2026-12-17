@@ -1,7 +1,40 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-17 23:56",
+  "updated_at": "2026-12-18 01:56",
   "days": [
+    {
+      "date": "2026-12-18",
+      "weekday": "周五",
+      "items": [
+        {
+          "id": "95e8f10b",
+          "kicker": "位置要加价",
+          "category": "AI模型",
+          "title": "MiniMax M4增设美国推理接口，同款贵50%",
+          "body": "12月17日，MiniMax的M4和M4 Highspeed已[通过合作伙伴的美国基础设施上线](https://www.weex.news/zh-CN/news/detail/minimax-adds-us-inference-api-for-m4-with-the-same-model-priced-50-higher-peolff4mtttry0trdf2zsmx0)，按量计费。没有美国部署要求时，贵出的这50%买的只是运行位置。",
+          "stats": [
+            {
+              "label": "M4输入",
+              "value": "1.20美元/百万token"
+            },
+            {
+              "label": "M4输出",
+              "value": "4.65美元/百万token"
+            },
+            {
+              "label": "Highspeed输入",
+              "value": "2.40美元/百万token"
+            },
+            {
+              "label": "Highspeed输出",
+              "value": "9.30美元/百万token"
+            }
+          ],
+          "source_url": "https://www.weex.news/zh-CN/news/detail/minimax-adds-us-inference-api-for-m4-with-the-same-model-priced-50-higher-peolff4mtttry0trdf2zsmx0",
+          "image": "assets/2026-12-18/95e8f10b.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "weekday": "周四",
