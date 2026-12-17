@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 05:57",
+  "updated_at": "2026-12-18 07:57",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "bea5b0ca",
+          "kicker": "不用开实例",
+          "category": "AI开发者",
+          "title": "AMD 中国站免费 API 每日重置额度",
+          "body": "[Token Factory](https://amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/token-factory/) 只在中国站提供，复制 API Key 就能调用 Radeon GPU 上托管的模型。每日用量上限在北京时间 0 点重置，官方也明确说它只作试用和开发，不适合生产环境。",
+          "stats": [
+            {
+              "label": "接口地址",
+              "value": "developer.amd.com.cn/radeon/api/v1"
+            },
+            {
+              "label": "协议",
+              "value": "OpenAI / Anthropic 兼容"
+            }
+          ],
+          "source_url": "https://amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/token-factory/",
+          "image": "assets/2026-12-18/bea5b0ca.webp"
+        },
         {
           "id": "0e069ddb",
           "kicker": "一项目一间房",
