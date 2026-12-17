@@ -1,7 +1,32 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-16 21:57",
+  "updated_at": "2026-12-17 09:57",
   "days": [
+    {
+      "date": "2026-12-17",
+      "weekday": "周四",
+      "items": [
+        {
+          "id": "492d0c14",
+          "kicker": "官方 crate 来了",
+          "category": "AI编程",
+          "title": "Anthropic 推出 Claude API 官方 Rust SDK 公开测试版",
+          "body": "运行 `cargo add anthropic` 就能装上这套[官方 Rust SDK](http://growthengineer.ai/news/anthropic-releases-an-official-rust-sdk-for-the-claude-api-in-public-beta)，Claude API 的请求和响应都有了类型。1.0 之前小版本更新可能带来破坏性变更，接入时先锁住版本更稳妥。",
+          "stats": [
+            {
+              "label": "版本",
+              "value": "0.1.0"
+            },
+            {
+              "label": "Rust 要求",
+              "value": "1.94.1 或更高"
+            }
+          ],
+          "source_url": "http://growthengineer.ai/news/anthropic-releases-an-official-rust-sdk-for-the-claude-api-in-public-beta",
+          "image": "assets/2026-12-17/492d0c14.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "weekday": "周三",
