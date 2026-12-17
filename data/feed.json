@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-17 13:57",
+  "updated_at": "2026-12-17 14:56",
   "days": [
     {
       "date": "2026-12-17",
       "weekday": "周四",
       "items": [
+        {
+          "id": "9cb4570a",
+          "kicker": "云上也管制",
+          "category": "AI云计算",
+          "title": "美国芯片规则下，甲骨文将退还133亿美元客户预付款",
+          "body": "[11月19日生效的规则](https://dealroom.co/news/182408-oracle-to-refund-13-3b-after-us-chip-rules-kill-data-centre-deals/)要求，为总部位于中国、澳门等受限目的地的公司提供大量算力的数据中心须取得许可证。甲骨文称，被取消合同的价值已由同等或更好条款的新合同全部补回。",
+          "stats": [
+            {
+              "label": "一年内到期",
+              "value": "65亿美元"
+            },
+            {
+              "label": "一年后到期",
+              "value": "68亿美元"
+            }
+          ],
+          "source_url": "https://dealroom.co/news/182408-oracle-to-refund-13-3b-after-us-chip-rules-kill-data-centre-deals/",
+          "image": "assets/2026-12-17/9cb4570a.jpg"
+        },
         {
           "id": "ea5ecbe0",
           "kicker": "只给审核过的防守方",
