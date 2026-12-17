@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-17 15:57",
+  "updated_at": "2026-12-17 17:57",
   "days": [
     {
       "date": "2026-12-17",
       "weekday": "周四",
       "items": [
+        {
+          "id": "bbab1228",
+          "kicker": "缓存才是降价",
+          "category": "AI模型",
+          "title": "豆包 Seed 2.2 Turbo 上下文扩到 1024K，基础价不变",
+          "body": "[火山方舟官方价目](https://www.volcengine.com/docs/82379/1544106)里，Doubao-Seed-2.2-turbo 每百万 token 输入 3 元、输出 15 元，与只支持 256K 输入的 2.1-turbo 相同。它的非音频缓存命中价降到 0.15 元，只有上一代 0.60 元的四分之一，长任务反复读同一段前缀时这笔账最先见效。",
+          "stats": [],
+          "source_url": "https://www.volcengine.com/docs/82379/1544106",
+          "image": "assets/2026-12-17/bbab1228.webp"
+        },
         {
           "id": "ef1f5230",
           "kicker": "一场戏演完",
