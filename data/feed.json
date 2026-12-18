@@ -1,11 +1,71 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 11:56",
+  "updated_at": "2026-12-18 13:56",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "263d9997",
+          "kicker": "广告付推理费",
+          "category": "AI应用",
+          "title": "Freebuff 融资1500万美元，要让 AI 免费",
+          "body": "[12月15日的公告](https://freebuff.com/blog/we-raised-15m-to-keep-ai-free)里，16个国家不限量使用，其他地区每天至少五小时。代价也写得直白，广告占了它收入的92%。",
+          "stats": [],
+          "source_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+          "image": "assets/2026-12-18/263d9997.webp"
+        },
+        {
+          "id": "e8ee3bf4",
+          "kicker": "海外算力改收租",
+          "category": "AI基础设施",
+          "title": "英伟达拟保留海外服务器所有权并分成租金",
+          "body": "据知情人士，英伟达已向美国境外区域性云厂商[提出 Vera Rubin 200 的多年期条款](https://www.businesstimes.com.sg/companies-markets/nvidia-proposes-new-revenue-sharing-terms-cloud-providers)，服务器所有权留在英伟达，GPU 小时租金按约 5 美元与约 8 美元两道门槛分成。黄仁勋上周称这一转向有助于防止芯片被走私到中国；条款细节仍在敲定、可能变化，英伟达拒绝置评。",
+          "stats": [
+            {
+              "label": "英伟达先分",
+              "value": "最初约 5 美元/小时"
+            },
+            {
+              "label": "云厂商所得",
+              "value": "5 至约 8 美元/小时部分"
+            },
+            {
+              "label": "超过门槛",
+              "value": "约 8 美元/小时以上双方再分"
+            }
+          ],
+          "source_url": "https://www.businesstimes.com.sg/companies-markets/nvidia-proposes-new-revenue-sharing-terms-cloud-providers",
+          "image": "assets/2026-12-18/e8ee3bf4.webp"
+        },
+        {
+          "id": "78bc52f8",
+          "kicker": "说话时也在听",
+          "category": "AI模型",
+          "title": "Google 发布首个全双工模型 Gemini Live Duplex 1",
+          "body": "12 月 16 日，Google DeepMind 发布 Gemini Live 1 与 [Gemini Live Duplex 1](https://tsnmedia.org/gemini-live-duplex-1/)，后者被 Google 称为其首个全双工模型：说话时仍同时接收你的音频与实时视频，可给出“嗯哼”式倾听反馈、主动插话纠错或回应刚展示的内容，你也能随时打断它，对话不再轮流进行。Live 1 是面向生产环境语音智能体的主力模型，正在 Gemini 应用的移动端 Gemini Live 中推出，Duplex 1 则主要针对英语优化，两者都可在 Google AI Studio 试用并通过 Live Interactions API 接入；榜单名次与分数均为 Google 公布或引用的第三方口径，尚无独立测试验证其插话判断。",
+          "stats": [
+            {
+              "label": "Speech-to-Speech Index",
+              "value": "Duplex 1 第一 · Live 1 第三（Google 口径）"
+            },
+            {
+              "label": "Full-Duplex-Bench v1.5",
+              "value": "88.4%（Google 口径）"
+            },
+            {
+              "label": "Live 1 语言",
+              "value": "70+"
+            },
+            {
+              "label": "两款声音",
+              "value": "2000+"
+            }
+          ],
+          "source_url": "https://tsnmedia.org/gemini-live-duplex-1/",
+          "image": "assets/2026-12-18/78bc52f8.webp"
+        },
         {
           "id": "b2f1e4cf",
           "kicker": "同权重组队",
