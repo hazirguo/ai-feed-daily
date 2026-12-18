@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 03:56",
+  "updated_at": "2026-12-19 06:58",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "cfc40ef0",
+          "kicker": "一张卡装下",
+          "category": "AI模型",
+          "title": "Meta 开源 Muse Glimmer 1.5，30B 模型单卡本地跑",
+          "body": "靠 4-bit KV cache 量化，[Muse Glimmer 1.5](https://research.meta.ai/blog/muse-glimmer-1-5) 在 32GB 内存上就能装下百万 token 上下文。配套的 muse-inference 也已开源，三行命令即可起一个本地 HTTP 服务供现有应用接入。",
+          "stats": [
+            {
+              "label": "DeepSWE v1.1",
+              "value": "74.1"
+            },
+            {
+              "label": "Qwen4-35B-A3B 同项",
+              "value": "63.0"
+            }
+          ],
+          "source_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+          "image": "assets/2026-12-19/cfc40ef0.webp"
+        },
         {
           "id": "4b6abf67",
           "kicker": "到中国就关停",
