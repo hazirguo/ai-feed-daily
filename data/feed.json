@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 17:56",
+  "updated_at": "2026-12-18 19:56",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "35adf743",
+          "kicker": "透明图直出",
+          "category": "AI图像",
+          "title": "腾讯混元发布 Hy Image3.5 专业级生图模型",
+          "body": "12月17日上线的正式版新增[透明图生成](https://news.qq.com/rain/a/20261217A07JSN00)，能直出带 Alpha 通道的透明背景素材。腾讯云 API 上 2K 图 0.20 元/张，只对输出图片收费。",
+          "stats": [],
+          "source_url": "https://news.qq.com/rain/a/20261217A07JSN00",
+          "image": "assets/2026-12-18/35adf743.png"
+        },
         {
           "id": "e9892cb3",
           "kicker": "密钥不进沙箱",
