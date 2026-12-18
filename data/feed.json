@@ -1,11 +1,26 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 19:56",
+  "updated_at": "2026-12-18 21:56",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "9d3b627c",
+          "kicker": "一机一码",
+          "category": "AI机器人",
+          "title": "机器人产品标识码国家标准发布，2027年2月1日实施",
+          "body": "这串[20位编码](https://www.samr.gov.cn/xw/sj/art/2026/art_b7d2b3db7ce642debcbc6d2970a57129.html)把制造商、产品说明和单机顺序号编进同一个标识。标识至少要有数字存储、供人识读和机器识读三种形式。",
+          "stats": [
+            {
+              "label": "标准号",
+              "value": "GB/T 48541—2026"
+            }
+          ],
+          "source_url": "https://www.samr.gov.cn/xw/sj/art/2026/art_b7d2b3db7ce642debcbc6d2970a57129.html",
+          "image": ""
+        },
         {
           "id": "35adf743",
           "kicker": "透明图直出",
