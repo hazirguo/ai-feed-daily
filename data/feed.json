@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 07:57",
+  "updated_at": "2026-12-18 09:56",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "305c6b79",
+          "kicker": "反过来优化",
+          "category": "AI基础设施",
+          "title": "无问芯穹发布 EvoInf，四大国产芯片同步 Day0 适配",
+          "body": "12月17日发布的 [EvoInf](https://field.10jqka.com.cn/20261217/c683010351.shtml) 首批开源 EvoKernel、EvoInfer 与 EvoEngine，分别覆盖算子优化、端到端推理优化和专属推理引擎构建。四大国产芯片平台完成 Day0 适配后，GLM-5.3-Flash 单并发推理实现了 2.2 至 4.2 倍的端到端加速。",
+          "stats": [],
+          "source_url": "https://field.10jqka.com.cn/20261217/c683010351.shtml",
+          "image": "assets/2026-12-18/305c6b79.png"
+        },
         {
           "id": "bea5b0ca",
           "kicker": "不用开实例",
