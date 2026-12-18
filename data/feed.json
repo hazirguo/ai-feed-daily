@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 13:56",
+  "updated_at": "2026-12-18 14:57",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "d419f974",
+          "kicker": "只到周一夜里",
+          "category": "AI编程",
+          "title": "Qoder 极致档限时免费，四折优惠同步开启",
+          "body": "12月16日至21日23:59（UTC+8），个人版 Pro、Pro+ 和 Ultra 订阅者可[免费使用 Qoder 极致档](https://forum.qoder.com/t/ultimate-tier-limited-time-free-and-60-off/14735)，Lite 档不在免费之列。活动期内所有个人用户使用极致档都按 0.8 倍计费，相当于原价四折。",
+          "stats": [],
+          "source_url": "https://forum.qoder.com/t/ultimate-tier-limited-time-free-and-60-off/14735",
+          "image": "assets/2026-12-18/d419f974.png"
+        },
         {
           "id": "263d9997",
           "kicker": "广告付推理费",
