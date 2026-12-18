@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 15:58",
+  "updated_at": "2026-12-18 17:56",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "e9892cb3",
+          "kicker": "密钥不进沙箱",
+          "category": "AI智能体",
+          "title": "火山 Managed Agents 正式发布，支持企业自托管工具执行",
+          "body": "[火山 Managed Agents 已全量上线](https://www.shaqiu.cn/tracking/product%3Avolcengine%3Amanaged-agents%3A20261217)，开发者和企业客户可通过火山方舟控制台接入。自托管模式把工具执行、文件系统和网络留在企业侧，密钥由 Vault 托管且不进入沙箱。",
+          "stats": [
+            {
+              "label": "公测客户",
+              "value": "超过10000家"
+            },
+            {
+              "label": "累计 Session",
+              "value": "超过1000万个"
+            }
+          ],
+          "source_url": "https://www.shaqiu.cn/tracking/product%3Avolcengine%3Amanaged-agents%3A20261217",
+          "image": "assets/2026-12-18/e9892cb3.png"
+        },
         {
           "id": "3ec1ae32",
           "kicker": "猜想先行，实验买单",
