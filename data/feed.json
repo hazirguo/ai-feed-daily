@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 09:56",
+  "updated_at": "2026-12-18 11:56",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "b2f1e4cf",
+          "kicker": "同权重组队",
+          "category": "AI模型",
+          "title": "Perplexity 以 MIT 开放基于智谱 GLM 的 Hydra 1 Flash",
+          "body": "多个同权重智能体在 [JavaScript 沙箱](https://huggingface.co/perplexity-ai/hydra-1-flash) 里搜网页，并通过共享留言板异步协调。配套的 Rust harness 可用 cargo 安装，官方示例直接启动四个 peer。",
+          "stats": [
+            {
+              "label": "参数",
+              "value": "321B MoE，每 token 激活 8/288 专家"
+            },
+            {
+              "label": "Legal Research Bench v2",
+              "value": "55.77%，$0.09/任务"
+            }
+          ],
+          "source_url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
+          "image": "assets/2026-12-18/b2f1e4cf.png"
+        },
         {
           "id": "305c6b79",
           "kicker": "反过来优化",
