@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 23:56",
+  "updated_at": "2026-12-19 01:56",
   "days": [
+    {
+      "date": "2026-12-19",
+      "weekday": "周六",
+      "items": [
+        {
+          "id": "59dc2d57",
+          "kicker": "跨机器干活",
+          "category": "AI编程",
+          "title": "Perplexity 发布 Perplexity for Engineering 编码智能体",
+          "body": "[Perplexity for Engineering](https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering) 已向 Pro 和 Max 用户开放 Mac 应用与 macOS、Linux 版 CLI。Connected Devices 能把笔记本、工作站和远程 Linux 或 GPU 服务器接进同一个工作区。",
+          "stats": [],
+          "source_url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+          "image": "assets/2026-12-19/59dc2d57.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "weekday": "周五",
