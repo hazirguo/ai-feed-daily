@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 21:56",
+  "updated_at": "2026-12-18 23:56",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "44e1e642",
+          "kicker": "贴着引擎跑",
+          "category": "AI基础设施",
+          "title": "英伟达 Dynamo 1.8 发布，Sidecar 模式正式转正",
+          "body": "vLLM、SGLang 与 TensorRT-LLM 都不用改，[Dynamo v1.8.0](https://github.com/ai-dynamo/dynamo/releases/tag/v1.8.0) 的 Sidecar 贴着引擎走原生 API，原启动命令照跑就能接上路由与分离式推理。只是这次升级不能直接滚，官方把多项需要迁移操作的变更单列了出来，先过一遍再动集群。",
+          "stats": [
+            {
+              "label": "前端 CPU 饱和时 TTFT 中位数",
+              "value": "下降 62.7%"
+            },
+            {
+              "label": "vLLM Sidecar 常驻内存（840 万缓存块）",
+              "value": "1,361 → 941 MiB"
+            }
+          ],
+          "source_url": "https://github.com/ai-dynamo/dynamo/releases/tag/v1.8.0",
+          "image": "assets/2026-12-18/44e1e642.png"
+        },
         {
           "id": "9d3b627c",
           "kicker": "一机一码",
