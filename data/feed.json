@@ -1,11 +1,44 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-18 14:57",
+  "updated_at": "2026-12-18 15:58",
   "days": [
     {
       "date": "2026-12-18",
       "weekday": "周五",
       "items": [
+        {
+          "id": "3ec1ae32",
+          "kicker": "猜想先行，实验买单",
+          "category": "AI科研",
+          "title": "Anthropic 拿出最高1亿美元，请科学家验证 Claude 的生物学猜想",
+          "body": "12月17日上线的 [Claude Conjectures](https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/) 公开了数百条尚未经实验确认的候选发现。入选的学术或非营利项目可先拿到12万美元现金，另有10万美元的 Claude 使用额度。",
+          "stats": [],
+          "source_url": "https://www.reuters.com/science/anthropic-offers-scientists-up-100-million-grants-test-biology-conjectures-2026-12-17/",
+          "image": "assets/2026-12-18/3ec1ae32.jpg"
+        },
+        {
+          "id": "7349b43d",
+          "kicker": "明年已售罄",
+          "category": "AI芯片",
+          "title": "美光营收创新高，称存储短缺看不到尽头",
+          "body": "美光2027年HBM的[价格和供货量都已定完，产能全部售罄](https://theradar.co.kr/en/article/20261218000013)。CEO桑贾伊·梅赫罗特拉称，2027年和2028年DRAM供需会比今年更紧。",
+          "stats": [
+            {
+              "label": "财年一季度营收",
+              "value": "636.1亿美元"
+            },
+            {
+              "label": "营收同比",
+              "value": "+366%"
+            },
+            {
+              "label": "调整后毛利率",
+              "value": "87.0%"
+            }
+          ],
+          "source_url": "https://theradar.co.kr/en/article/20261218000013",
+          "image": "assets/2026-12-18/7349b43d.webp"
+        },
         {
           "id": "d419f974",
           "kicker": "只到周一夜里",
