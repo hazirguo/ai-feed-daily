@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 06:58",
+  "updated_at": "2026-12-19 07:57",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "238e426b",
+          "kicker": "自研芯找外援",
+          "category": "AI芯片",
+          "title": "小鹏图灵芯片成立独立公司拓展外供",
+          "body": "36氪12月18日报道，小鹏已把图灵芯片业务放进[独立公司极睿智芯](https://tech.ifeng.com/c/8yxNah6PmwJ)，并计划引入外部融资。蔚来神玑、理想马赫都已先行拆分，小鹏这次把端侧推理芯片也推向了外部市场。",
+          "stats": [
+            {
+              "label": "单颗有效算力",
+              "value": "750 TOPS"
+            },
+            {
+              "label": "端侧模型上限",
+              "value": "300亿参数"
+            }
+          ],
+          "source_url": "https://tech.ifeng.com/c/8yxNah6PmwJ",
+          "image": "assets/2026-12-19/238e426b.jpg"
+        },
         {
           "id": "cfc40ef0",
           "kicker": "一张卡装下",
