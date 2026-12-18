@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 01:56",
+  "updated_at": "2026-12-19 03:56",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "4b6abf67",
+          "kicker": "到中国就关停",
+          "category": "AI政策",
+          "title": "卢特尼克称芯片追踪要求正在制定中",
+          "body": "12月17日，卢特尼克说商务部正起草规则，要求厂商把[位置验证软件](https://www.channelnewsasia.com/business/lutnick-chip-tracking-requirement-6725201)装进芯片，产品一到中国就须关停。他给出的时间表是未来几周内出台。",
+          "stats": [],
+          "source_url": "https://www.channelnewsasia.com/business/lutnick-chip-tracking-requirement-6725201",
+          "image": "assets/2026-12-19/4b6abf67.jpg"
+        },
         {
           "id": "59dc2d57",
           "kicker": "跨机器干活",
