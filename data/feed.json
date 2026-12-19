@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 07:57",
+  "updated_at": "2026-12-19 09:56",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "fd3dd110",
+          "kicker": "证明有人接手",
+          "category": "AI科研",
+          "title": "《科学》把 AI 变革数学评为 2026 年度突破",
+          "body": "12月17日公布的榜单把[AI 对数学研究的变革性影响](https://www.facebook.com/PeoplesDaily/posts/pfbid02WZismtTcuwggNdj6dhJcqeqA8BNsfh66hSRNNQzKq4rNNMoLueVwYUamGUuxEvzcl)放在了年度突破的位置。中国主导的胶球证据与核钟进展也进了同一份十大名单。",
+          "stats": [],
+          "source_url": "https://www.facebook.com/PeoplesDaily/posts/pfbid02WZismtTcuwggNdj6dhJcqeqA8BNsfh66hSRNNQzKq4rNNMoLueVwYUamGUuxEvzcl",
+          "image": "assets/2026-12-19/fd3dd110.jpg"
+        },
         {
           "id": "238e426b",
           "kicker": "自研芯找外援",
