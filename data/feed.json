@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 19:56",
+  "updated_at": "2026-12-19 21:57",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "3615161b",
+          "kicker": "手机进沙箱",
+          "category": "AI沙箱",
+          "title": "Vercel Sandbox 可原生运行 Android 16",
+          "body": "[Vercel Labs 的公开镜像](https://vercel.com/changelog/run-android-in-vercel-sandbox)让 Android 16 在 iad1 的 arm64 沙箱上原生运行，不再需要模拟器。镜像内置 adb，智能体能从终端装应用并截图验证。",
+          "stats": [],
+          "source_url": "https://vercel.com/changelog/run-android-in-vercel-sandbox",
+          "image": "assets/2026-12-19/3615161b.webp"
+        },
         {
           "id": "acd1acbf",
           "kicker": "零价试跑",
