@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 15:56",
+  "updated_at": "2026-12-19 17:56",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "4a3e3247",
+          "kicker": "试错变贵了",
+          "category": "AI视频",
+          "title": "Seedance 2.6 开放 API，取消 480p 与样片模式",
+          "body": "国内走火山方舟、国际走 BytePlus，[Seedance 2.6 标准版](https://en.theblockbeats.news/flash/383708)12月19日正式开放调用。全系取消了 480p 和先出样片再放大的模式，试错只能从 720p 起步。",
+          "stats": [],
+          "source_url": "https://en.theblockbeats.news/flash/383708",
+          "image": "assets/2026-12-19/4a3e3247.png"
+        },
         {
           "id": "a9ecced8",
           "kicker": "一任务一仓库",
