@@ -1,11 +1,34 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 09:56",
+  "updated_at": "2026-12-19 11:56",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "ca745951",
+          "kicker": "少说四成",
+          "category": "AI模型",
+          "title": "谷歌推出 Gemini Helium，主打高频工作负载",
+          "body": "[Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?ref=testingcatalog.com) 在默认思考档就追平 Hydrogen 的最高智能分，输出 token 却少了四成以上。它已在 Gemini API、Google AI Studio 和 Antigravity 推出，现在就能切换过去试。",
+          "stats": [
+            {
+              "label": "API 价格",
+              "value": "输入 $1.50 / 输出 $7.50 每百万 token"
+            },
+            {
+              "label": "上下文",
+              "value": "100 万 token"
+            },
+            {
+              "label": "AA 智能指数 v5.1",
+              "value": "55（xhigh）"
+            }
+          ],
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?ref=testingcatalog.com",
+          "image": "assets/2026-12-19/ca745951.png"
+        },
         {
           "id": "fd3dd110",
           "kicker": "证明有人接手",
