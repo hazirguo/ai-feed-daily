@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 13:57",
+  "updated_at": "2026-12-19 15:56",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "a9ecced8",
+          "kicker": "一任务一仓库",
+          "category": "AI机器人",
+          "title": "宇树开源 UnifoLM-WBT V3.0，300多小时全身操作数据",
+          "body": "[UnifoLM-WBT-Dataset V3.0](https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30) 已在 Hugging Face 上线，213 个任务各拆成一个 LeRobot v3.0 仓库，可直接流式取用训练。每帧还附遥操作者的 SMPL 姿态参考，机器人动作旁就有对应的人体动作。",
+          "stats": [
+            {
+              "label": "遥操作 episode",
+              "value": "25,760 条"
+            },
+            {
+              "label": "场景",
+              "value": "8 类"
+            }
+          ],
+          "source_url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+          "image": ""
+        },
         {
           "id": "fbca618c",
           "kicker": "开源有保留",
