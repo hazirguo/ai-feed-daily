@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 21:57",
+  "updated_at": "2026-12-20 03:57",
   "days": [
+    {
+      "date": "2026-12-20",
+      "weekday": "周日",
+      "items": [
+        {
+          "id": "564b42f8",
+          "kicker": "代码自带证明",
+          "category": "AI编程",
+          "title": "Anthropic 开源类 Rust 语言 Rattle，验证做到机器码字节",
+          "body": "12月17日上线的 [Rattle](https://github.com/anthropics/rattle) 把 requires/ensures 契约写进类 Rust 语言，目标是把程序验证一路做到可执行文件的字节。它仍是未维护的研究预览，明确不要用于生产；附带的两个 Agent Skills 倒是能直接拷给编码智能体试写证明。",
+          "stats": [],
+          "source_url": "https://github.com/anthropics/rattle",
+          "image": "assets/2026-12-20/564b42f8.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "weekday": "周六",
