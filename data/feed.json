@@ -1,11 +1,75 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 11:56",
+  "updated_at": "2026-12-19 13:57",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "fbca618c",
+          "kicker": "开源有保留",
+          "category": "AI智能体",
+          "title": "CopilotKit 开源 OpenBot，智能体工作区可自托管",
+          "body": "[OpenBot](https://github.com/CopilotKit/OpenBot) 可用 Helm chart 部署到自己的 Kubernetes 集群。它的持久会话与记忆依赖单独授权的 CopilotKit Intelligence，生产部署需要生产许可证。",
+          "stats": [],
+          "source_url": "https://github.com/CopilotKit/OpenBot",
+          "image": "assets/2026-12-19/fbca618c.png"
+        },
+        {
+          "id": "e188bdeb",
+          "kicker": "远程算力也算转运",
+          "category": "AI政策",
+          "title": "BIS 新增 47 个实体至出口管制清单，12月18日已生效",
+          "body": "BIS 称最大一组 19 个实体有把先进计算物项转用于中国超级智能研发的不可接受风险，该组带 Footnote 4 标记，限制延伸到某些使用美国技术在境外生产的物项。新列实体对受美国《出口管理条例》管辖的物项申请许可证按[推定拒绝](https://www.malaymail.com/news/money/2026/12/19/us-puts-malaysian-entities-on-export-blacklist-over-china-ai-superintelligence-risks/247765)审查，向受关注最终用户远程提供算力也被明确列为转运风险。",
+          "stats": [
+            {
+              "label": "覆盖目的地",
+              "value": "12 个"
+            },
+            {
+              "label": "国家/地区条目",
+              "value": "51 个"
+            },
+            {
+              "label": "生效日期",
+              "value": "2026-12-18"
+            },
+            {
+              "label": "《联邦公报》刊登",
+              "value": "2026-12-22（计划）"
+            }
+          ],
+          "source_url": "https://www.malaymail.com/news/money/2026/12/19/us-puts-malaysian-entities-on-export-blacklist-over-china-ai-superintelligence-risks/247765",
+          "image": "assets/2026-12-19/e188bdeb.webp"
+        },
+        {
+          "id": "4806a5fb",
+          "kicker": "边听边看",
+          "category": "AI模型",
+          "title": "OpenAI 的默认语音模型加上了实时视频",
+          "body": "继 Gemini Live Duplex 1 之后，OpenAI 于 12 月 18 日把 GPT-Live-1.2 设为 ChatGPT Plus、Pro、Business 和 Enterprise 账户的默认语音模型，它能同时聆听、说话并观看摄像头画面或手机共享屏幕，Free 与 Go 账户则默认使用无完整视频包的 GPT-Live-1.2-Quip。开发者经 WebRTC 的 `v1/live/sessions` 接入 `gpt-live-1.2`，通话中可开关摄像头而不重启会话；[API 按秒计费](https://i10x.ai/news/openai-gpt-live-1-2-live-video-chat-chatgpt-api-pricing)，后端模型与工具调用另算，每分钟价不是通话的全部成本。",
+          "stats": [
+            {
+              "label": "活跃音频",
+              "value": "0.05 美元/分钟"
+            },
+            {
+              "label": "音频+视频",
+              "value": "0.07 美元/分钟"
+            },
+            {
+              "label": "视频附加",
+              "value": "0.02 美元/分钟，仅共享秒数"
+            },
+            {
+              "label": "待机",
+              "value": "0.02 美元/分钟"
+            }
+          ],
+          "source_url": "https://i10x.ai/news/openai-gpt-live-1-2-live-video-chat-chatgpt-api-pricing",
+          "image": "assets/2026-12-19/4806a5fb.webp"
+        },
         {
           "id": "ca745951",
           "kicker": "少说四成",
