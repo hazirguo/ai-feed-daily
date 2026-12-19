@@ -1,11 +1,34 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-19 17:56",
+  "updated_at": "2026-12-19 19:56",
   "days": [
     {
       "date": "2026-12-19",
       "weekday": "周六",
       "items": [
+        {
+          "id": "acd1acbf",
+          "kicker": "零价试跑",
+          "category": "AI模型",
+          "title": "INTELLECT-4 免费端点已上线 OpenRouter",
+          "body": "12月19日上线的[免费端点](https://openrouter.ai/prime-intellect/intellect-4-20261218:free)输入输出都不收费，只卡速率限制。它由 DeepSeek-V4-Flash 后训练而来，目标是能长时间跑的智能体活儿。",
+          "stats": [
+            {
+              "label": "总参数",
+              "value": "284B"
+            },
+            {
+              "label": "激活参数",
+              "value": "13B"
+            },
+            {
+              "label": "上下文",
+              "value": "1,048,576 tokens"
+            }
+          ],
+          "source_url": "https://openrouter.ai/prime-intellect/intellect-4-20261218:free",
+          "image": "assets/2026-12-19/acd1acbf.jpg"
+        },
         {
           "id": "4a3e3247",
           "kicker": "试错变贵了",
