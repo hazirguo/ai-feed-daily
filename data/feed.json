@@ -1,11 +1,73 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-20 09:56",
+  "updated_at": "2026-12-20 13:56",
   "days": [
     {
       "date": "2026-12-20",
       "weekday": "周日",
       "items": [
+        {
+          "id": "f6e8526d",
+          "kicker": "缓存底座摊开",
+          "category": "AI基础设施",
+          "title": "DeepSeek 公开 3FS vnext 与 15 页系统论文",
+          "body": "这套开源存储系统 12 月 18 日发布 vnext 分支（MIT 许可），新增纠删码与专用 KV 缓存客户端，[IT之家次日的报道](https://www.ithome.com/1/044/511.htm)整理了论文披露的生产数据。论文自报的一周生产数据里，DeepSeek-V4-Pro 的 KV 缓存平均命中率达 97.6%，未命中的那一小截才是重复预填充的成本所在。",
+          "stats": [
+            {
+              "label": "总存储（自报）",
+              "value": "约 1 EiB"
+            },
+            {
+              "label": "KV 缓存",
+              "value": "约 100 PiB / 300 节点"
+            },
+            {
+              "label": "V4-Flash 命中率",
+              "value": "95.0%（一周均值）"
+            },
+            {
+              "label": "平均聚合读带宽",
+              "value": "6.3 TiB/s"
+            },
+            {
+              "label": "读取延迟中位数",
+              "value": "14.7 毫秒"
+            },
+            {
+              "label": "命中率 95%→99% 测算",
+              "value": "用户成本降约 57%"
+            }
+          ],
+          "source_url": "https://www.ithome.com/1/044/511.htm",
+          "image": "assets/2026-12-20/f6e8526d.webp"
+        },
+        {
+          "id": "75602d3c",
+          "kicker": "公开版限速",
+          "category": "AI安全",
+          "title": "Anthropic 下一代 Opus 起封堵 LLM 预训练研究",
+          "body": "12月18日的公告把封堵设为默认且对用户可见，范围覆盖[预训练数据、分词器、模型架构、优化器与规模扩展](https://todayforai.com/en/items/art-0f3e0068-e8e)，被拦工作在 Anthropic 自有应用中自动回退到更早的 Claude 模型，API 开发者可选择启用回退。内部研究模型却不受这些限制；Anthropic 称下一次重大预训练已至少推迟六周，新前沿模型用于能力研究前还要测试 14 天等待期。",
+          "stats": [
+            {
+              "label": "训练调整",
+              "value": "自 Fable 5.2 起放慢预训练方法、架构与内核进步"
+            },
+            {
+              "label": "公开版能力目标",
+              "value": "不大幅超过 Opus 5.5（Anthropic 口径）"
+            },
+            {
+              "label": "暂不封堵",
+              "value": "多数强化学习与内核工作"
+            },
+            {
+              "label": "不在范围",
+              "value": "金融模型、推荐系统、反欺诈等非 LLM 工作"
+            }
+          ],
+          "source_url": "https://todayforai.com/en/items/art-0f3e0068-e8e",
+          "image": "assets/2026-12-20/75602d3c.jpg"
+        },
         {
           "id": "a1938e7a",
           "kicker": "不用带密钥",
