@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-20 13:56",
+  "updated_at": "2026-12-20 21:57",
   "days": [
     {
       "date": "2026-12-20",
       "weekday": "周日",
       "items": [
+        {
+          "id": "d0a19726",
+          "kicker": "卡在内存",
+          "category": "AI芯片",
+          "title": "华为据报2027年瞄准200多万颗AI芯片，内存吃紧",
+          "body": "路透12月18日的报道说，华为给供应商的2027年规划指引是[200多万颗昇腾AI芯片](https://growthengineer.ai/news/huawei-reportedly-targets-2-million-ai-chips-in-2027-but-hbm-is-short)。摩根士丹利估计，国产HBM3E在2027年只能支撑约80万颗加速卡。",
+          "stats": [
+            {
+              "label": "2026年昇腾出货",
+              "value": "超100万颗"
+            },
+            {
+              "label": "长鑫HBM3E良率",
+              "value": "约40%"
+            }
+          ],
+          "source_url": "https://growthengineer.ai/news/huawei-reportedly-targets-2-million-ai-chips-in-2027-but-hbm-is-short",
+          "image": "assets/2026-12-20/d0a19726.jpg"
+        },
         {
           "id": "f6e8526d",
           "kicker": "缓存底座摊开",
