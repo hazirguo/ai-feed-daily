@@ -1,11 +1,73 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-21 09:56",
+  "updated_at": "2026-12-21 13:57",
   "days": [
     {
       "date": "2026-12-21",
       "weekday": "周一",
       "items": [
+        {
+          "id": "5d3d3491",
+          "kicker": "先想再动手",
+          "category": "具身智能",
+          "title": "优必选 Thinker-RSI 让机器人先预测再纠错",
+          "body": "优必选 12 月 20 日[推出 Thinker-RSI](https://tech.ifeng.com/c/8z0wBdHUEaj)，把递归自我改进引入人形机器人全身控制：S2 智能体层做规划、记忆与检查，S1 技能层收纳 VLA、世界模型等操作技能，S0 控制器负责底层执行，Harness RSI 迭代校验标准与恢复策略，Policy RSI 用校验过的子任务片段再训练技能模型。真机上 Walker C1 抓放成功率从 6% 升到 44%、Cruzr S2 二十次导航与工件放置成功 17 次，均为优必选官方自测且样本小，44% 也意味着多数尝试仍会失败。",
+          "stats": [
+            {
+              "label": "RoboDojo（仿真，官方自测）",
+              "value": "29% → 33%，加深度预测 45%"
+            },
+            {
+              "label": "RoboColiseum（仿真，官方自测）",
+              "value": "14% → 32%"
+            },
+            {
+              "label": "DexJoCo（仿真，官方自测）",
+              "value": "55% → 65%"
+            },
+            {
+              "label": "上下文 Token（官方称，无基线披露）",
+              "value": "约 −90%"
+            }
+          ],
+          "source_url": "https://tech.ifeng.com/c/8z0wBdHUEaj",
+          "image": "assets/2026-12-21/5d3d3491.png"
+        },
+        {
+          "id": "c5067214",
+          "kicker": "开放权重有门槛",
+          "category": "AI模型",
+          "title": "Mistral 5 Nano 与 Flash 开放权重预览发布",
+          "body": "Mistral 于 12 月 17 日[公开预览 Nano 与 Flash](https://dev.to/louhmi_was_lost/mistral-5-nano-and-flash-open-weight-models-that-run-in-house-721)，两款模型与英伟达通过 Nemotron Coalition 联合预训练，权重已上 Hugging Face，API 已在 Mistral 平台与 OpenRouter 上线。开放权重并不等于无条件商用：任意连续 12 个月总收入超过 10 亿美元者与模型即服务运营商，仍须另行取得 Mistral 的商业许可。",
+          "stats": [
+            {
+              "label": "Nano 规模",
+              "value": "95.2B / 激活约 6.7B · 单张 H100/H200"
+            },
+            {
+              "label": "Flash 规模",
+              "value": "422.1B / 激活约 24.1B · 需 8×H100 等"
+            },
+            {
+              "label": "上下文 / 最大输出",
+              "value": "1M / 256K token"
+            },
+            {
+              "label": "Nano 预览价（输入/输出）",
+              "value": "0.105 / 0.30 美元·每百万 token"
+            },
+            {
+              "label": "Flash 预览价（输入/输出）",
+              "value": "0.21 / 0.60 美元·每百万 token"
+            },
+            {
+              "label": "Artificial Analysis 评分",
+              "value": "Flash 40.4 · Nano 约 35.6–35.7"
+            }
+          ],
+          "source_url": "https://dev.to/louhmi_was_lost/mistral-5-nano-and-flash-open-weight-models-that-run-in-house-721",
+          "image": "assets/2026-12-21/c5067214.webp"
+        },
         {
           "id": "a922b189",
           "kicker": "芯片要报位置",
