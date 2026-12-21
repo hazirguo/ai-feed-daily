@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-20 21:57",
+  "updated_at": "2026-12-21 09:56",
   "days": [
+    {
+      "date": "2026-12-21",
+      "weekday": "周一",
+      "items": [
+        {
+          "id": "a922b189",
+          "kicker": "芯片要报位置",
+          "category": "AI政策",
+          "title": "美国参议院无异议通过AI芯片出口管制",
+          "body": "《芯片安全法》是其中一项，要求[出口芯片带位置验证](https://www.aljazeera.com/amp/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal)等追踪手段，防止被转运到受限目的地。众议院预计周一表决类似立法。",
+          "stats": [],
+          "source_url": "https://www.aljazeera.com/amp/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+          "image": "assets/2026-12-21/a922b189.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "weekday": "周日",
