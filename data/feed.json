@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-22 13:56",
+  "updated_at": "2026-12-22 21:57",
   "days": [
     {
       "date": "2026-12-22",
       "weekday": "周二",
       "items": [
+        {
+          "id": "db82684a",
+          "kicker": "只差签字",
+          "category": "AI政策",
+          "title": "美国会两院无异议通过史上最严芯片管制法案",
+          "body": "这套[法案](https://www.ctee.com.tw/news/20261222702008-430701)进一步收紧中国企业在海外取得算力的通道。法案已送交特朗普签署。",
+          "stats": [
+            {
+              "label": "众议院表决",
+              "value": "331票赞成、0票反对"
+            },
+            {
+              "label": "Blackwell级处理器禁售",
+              "value": "至少18个月"
+            }
+          ],
+          "source_url": "https://www.ctee.com.tw/news/20261222702008-430701",
+          "image": "assets/2026-12-22/db82684a.jpg"
+        },
         {
           "id": "a3c1407f",
           "kicker": "先拼单位成本",
