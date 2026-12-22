@@ -1,11 +1,77 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-22 09:56",
+  "updated_at": "2026-12-22 13:56",
   "days": [
     {
       "date": "2026-12-22",
       "weekday": "周二",
       "items": [
+        {
+          "id": "a3c1407f",
+          "kicker": "先拼单位成本",
+          "category": "AI模型",
+          "title": "月之暗面发布首款 Flash，主打日常工作",
+          "body": "[官方称](https://www.kimi.ai/blog/kimi-k3-2-flash) Kimi K3.2 Flash 已针对华为昇腾 950DT 与平头哥真武 M890 适配优化，未公布吞吐数字。API 与开放权重未来数周才跟上，尚未开放。",
+          "stats": [
+            {
+              "label": "上下文 / 输入",
+              "value": "1M token，原生图片与视频"
+            },
+            {
+              "label": "推出范围",
+              "value": "Kimi Work、Kimi Code、Kimi.ai、Kimi App，全量最长 12 小时"
+            },
+            {
+              "label": "API 计划价",
+              "value": "输入 $0.30、输出 $1.20 / 百万 token，尚未开放"
+            },
+            {
+              "label": "缓存输入计划价",
+              "value": "$0.006 / 百万 token，官方称低 98%"
+            },
+            {
+              "label": "Terminal-Bench 4.1",
+              "value": "60.6，厂商表 max 档；DeepSeek-V4.1-Flash-1214 为 61.1"
+            },
+            {
+              "label": "官方口径",
+              "value": "难任务上 K3.1 Pro 更强，与前沿模型仍有差距"
+            }
+          ],
+          "source_url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "image": "assets/2026-12-22/a3c1407f.webp"
+        },
+        {
+          "id": "4c2bf8f6",
+          "kicker": "进攻能力单独圈起来",
+          "category": "AI安全",
+          "title": "OpenAI 发布 GPT-6.2 Cyber，仅向经审查团队开放",
+          "body": "OpenAI 于 12 月 21 日推出 GPT-6.2 Cyber，称它在无源码分析编译后二进制与固件、找漏洞和写补丁上是自家最强模型，但[只向部分经审查的 Daybreak Red 客户开放](https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047)（含经 Amazon Bedrock），这些客户同时获得拒绝更少的 GPT-6.3 Astra。防御侧的 Daybreak Blue 则[扩大邀请，测试拒绝更少的 GPT-6 Astra 与 GPT-6.1 Sol](https://timesof.ai/2026/12/openai-releases-gpt-6-2-cyber-and-expands-daybreak-access)；密码学研究另计划 Daybreak for Cryptography 试点。",
+          "stats": [
+            {
+              "label": "ExploitBench Plus · GPT-6.2 Cyber",
+              "value": "82.7%（Chrome 渲染器任意代码执行）"
+            },
+            {
+              "label": "ExploitBench Plus · Gemini Titanium",
+              "value": "63.5%"
+            },
+            {
+              "label": "ExploitBench Plus · Mythos 5.2",
+              "value": "36.5%"
+            },
+            {
+              "label": "输出 token",
+              "value": "不到对比 Gemini 模型的五分之一"
+            },
+            {
+              "label": "数据口径",
+              "value": "OpenAI 厂商口径，未独立复现"
+            }
+          ],
+          "source_url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+          "image": "assets/2026-12-22/4c2bf8f6.jpg"
+        },
         {
           "id": "5ef51176",
           "kicker": "免费版先升级",
