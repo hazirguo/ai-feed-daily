@@ -1,7 +1,32 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-21 22:00",
+  "updated_at": "2026-12-22 09:56",
   "days": [
+    {
+      "date": "2026-12-22",
+      "weekday": "周二",
+      "items": [
+        {
+          "id": "5ef51176",
+          "kicker": "免费版先升级",
+          "category": "AI模型",
+          "title": "Anthropic 发布能力提升的 Claude Opus 与 Sonnet 5.6",
+          "body": "Anthropic 称，Sonnet 5.6 在 FrontierCode 2.0 与 TerminalBench 4.1 两项编程评测中[超过了 GPT-6.3 Astra](https://biz.chosun.com/en/en-it/2026/12/22/RUPF62TQERFVDPNZJDG3RBD77A/)。它已成为 Claude 免费版的默认模型，可以直接拿你手头的任务试。",
+          "stats": [
+            {
+              "label": "Opus 5.6 每百万 token",
+              "value": "输入 $4 · 输出 $20"
+            },
+            {
+              "label": "Sonnet 5.6 每百万 token",
+              "value": "输入 $2 · 输出 $10"
+            }
+          ],
+          "source_url": "https://biz.chosun.com/en/en-it/2026/12/22/RUPF62TQERFVDPNZJDG3RBD77A/",
+          "image": "assets/2026-12-22/5ef51176.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "weekday": "周一",
