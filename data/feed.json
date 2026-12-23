@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-22 21:57",
+  "updated_at": "2026-12-23 09:56",
   "days": [
+    {
+      "date": "2026-12-23",
+      "weekday": "周三",
+      "items": [
+        {
+          "id": "5e2c7496",
+          "kicker": "执行前先过审",
+          "category": "AI安全",
+          "title": "Google DeepMind 给自主 AI 智能体加上实时安全监督",
+          "body": "这套监督已开始向 Antigravity 的 Auto 模式推送，先管运行命令和访问链接，也覆盖 [Gemini 应用里的代码执行](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)。大多数裁决由代码和安全工具完成，AI 只在需要判断时介入，免得监督者自己也被藏在内容里的指令带偏。",
+          "stats": [],
+          "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "image": "assets/2026-12-23/5e2c7496.webp"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "weekday": "周二",
