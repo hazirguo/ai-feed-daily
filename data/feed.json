@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-23 13:56",
+  "updated_at": "2026-12-23 21:56",
   "days": [
     {
       "date": "2026-12-23",
       "weekday": "周三",
       "items": [
+        {
+          "id": "dccbdfdc",
+          "kicker": "升级前看一眼",
+          "category": "AI编程",
+          "title": "Codex CLI 0.180.0 把审批改成默认自动审查",
+          "body": "[Codex 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0?utm_source=aftergradient.com&utm_medium=referral) 让符合条件的 `workspace-write` 会话默认走自动审批审查。你显式选择的审查者和托管策略仍会被尊重。",
+          "stats": [],
+          "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0?utm_source=aftergradient.com&utm_medium=referral",
+          "image": "assets/2026-12-23/dccbdfdc.png"
+        },
         {
           "id": "ac33509f",
           "kicker": "用多少付多少",
