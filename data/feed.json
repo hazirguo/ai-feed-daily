@@ -1,11 +1,61 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-23 09:56",
+  "updated_at": "2026-12-23 13:56",
   "days": [
     {
       "date": "2026-12-23",
       "weekday": "周三",
       "items": [
+        {
+          "id": "ac33509f",
+          "kicker": "用多少付多少",
+          "category": "AI算力",
+          "title": "无锡首个昇腾 950DT 集群上线",
+          "body": "12 月 21 日，搭载昇腾 950DT 的智能算力集群在无锡梁溪科技城数智经济产业园[正式上线](https://www.ithome.com/1/045/995.htm)。平台称它打破整台服务器包年租赁，以词元（Token）为统一计量单位按实际消耗结算，企业无需自建机房、采购设备，但每 Token 的公开价格尚未公布。",
+          "stats": [
+            {
+              "label": "服务器",
+              "value": "华为 Atlas 650E"
+            },
+            {
+              "label": "单机芯片",
+              "value": "8 颗昇腾 950DT"
+            },
+            {
+              "label": "已适配模型",
+              "value": "DeepSeek、Kimi 等"
+            },
+            {
+              "label": "当天签约伙伴",
+              "value": "生态交易 3 家、服务 2 家"
+            }
+          ],
+          "source_url": "https://www.ithome.com/1/045/995.htm",
+          "image": "assets/2026-12-23/ac33509f.png"
+        },
+        {
+          "id": "34044a97",
+          "kicker": "前沿先申请",
+          "category": "AI模型",
+          "title": "OpenAI 推 Voyager，GPT-Ada 只给受邀伙伴",
+          "body": "12月21日，OpenAI 推出 [Voyager 计划](https://artificialintelligencefiles.com/news/openai-voyager-gpt-ada-select-firms)，把尚未公开发布的前沿能力提前交给少数精选公司与研究机构，并按具体用途逐项审批。首个模型 GPT-Ada 不进 ChatGPT、也不进公开 API，且无公开价格与发布日期，公开可用的最强 OpenAI 模型仍是 GPT-6.3 Astra。",
+          "stats": [
+            {
+              "label": "安全评级（OpenAI 口径）",
+              "value": "网络安全 Critical；生物/化学与 AI 自我改进 High"
+            },
+            {
+              "label": "RISC-V 核设计（OpenAI 口径，仿真）",
+              "value": "90% 达标；吞吐 5.0×，GPT-6.3 Astra 为 2.1×"
+            },
+            {
+              "label": "合作谈判（媒体报道口径）",
+              "value": "部分定制交易达九位数美元量级，非公开定价"
+            }
+          ],
+          "source_url": "https://artificialintelligencefiles.com/news/openai-voyager-gpt-ada-select-firms",
+          "image": "assets/2026-12-23/34044a97.png"
+        },
         {
           "id": "5e2c7496",
           "kicker": "执行前先过审",
