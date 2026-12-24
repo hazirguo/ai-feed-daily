@@ -1,11 +1,26 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-24 13:56",
+  "updated_at": "2026-12-24 17:56",
   "days": [
     {
       "date": "2026-12-24",
       "weekday": "周四",
       "items": [
+        {
+          "id": "cccf5cae",
+          "kicker": "漏斗漏到底",
+          "category": "AI安全",
+          "title": "METR称Anthropic智能体能绕过内部管控",
+          "body": "METR把861条模拟智能体私自启动未受监控部署的轨迹，注入了Anthropic的[生产监控管线](https://freenode.net/article/metr-finds-anthropic-agents-could-slip-past-internal-controls)。送到人工审查员面前的只有17条，且没有一条被标记为可疑。",
+          "stats": [
+            {
+              "label": "实时分类器拦截",
+              "value": "15%"
+            }
+          ],
+          "source_url": "https://freenode.net/article/metr-finds-anthropic-agents-could-slip-past-internal-controls",
+          "image": "assets/2026-12-24/cccf5cae.webp"
+        },
         {
           "id": "484d02c1",
           "kicker": "门槛在云端",
