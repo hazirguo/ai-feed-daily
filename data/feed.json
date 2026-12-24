@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-23 21:56",
+  "updated_at": "2026-12-24 09:56",
   "days": [
+    {
+      "date": "2026-12-24",
+      "weekday": "周四",
+      "items": [
+        {
+          "id": "0d2cc499",
+          "kicker": "过期前先用掉",
+          "category": "AI应用",
+          "title": "Claude 付费版的一次额度重置明天下午过期",
+          "body": "12 月 21 日上午 10 点（太平洋时间）前已开通的付费计划，可在 [Settings > Usage 里使用这次重置](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)，截止时间为北京时间 12 月 25 日 15:59。重置会清掉五小时与每周用量且不改变原有重置时间，过期不用就作废。",
+          "stats": [],
+          "source_url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion",
+          "image": "assets/2026-12-24/0d2cc499.webp"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "weekday": "周三",
