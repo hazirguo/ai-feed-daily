@@ -1,11 +1,73 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-24 09:56",
+  "updated_at": "2026-12-24 13:56",
   "days": [
     {
       "date": "2026-12-24",
       "weekday": "周四",
       "items": [
+        {
+          "id": "484d02c1",
+          "kicker": "门槛在云端",
+          "category": "AI模型",
+          "title": "智谱开放 GLM-5.4 完整权重",
+          "body": "智谱 12 月 23 日晚把 GLM-5.4 的完整权重放上 [Hugging Face 与 ModelScope](https://www.aichangelife.net/article/glm-5-4-open-weights-license-20261224-1200)。MXFP8 权重约 780GB、需数据中心级多卡部署，它的现实意义更多是给云托管与 API 市场添压价筹码。",
+          "stats": [
+            {
+              "label": "总参数 / 每 token 激活",
+              "value": "754B / 约 32B"
+            },
+            {
+              "label": "物理层 / 等效层数",
+              "value": "78 层 / 106 层"
+            },
+            {
+              "label": "上下文",
+              "value": "1M tokens"
+            },
+            {
+              "label": "官方对标（无第三方复测）",
+              "value": "2T–3T，训练算力 +约 10%"
+            },
+            {
+              "label": "授权",
+              "value": "免费商用自托管，超 10 亿美元营收 MaaS 须审查"
+            },
+            {
+              "label": "国内 API（每百万 token）",
+              "value": "输入 8 元 / 输出 28 元"
+            }
+          ],
+          "source_url": "https://www.aichangelife.net/article/glm-5-4-open-weights-license-20261224-1200",
+          "image": "assets/2026-12-24/484d02c1.webp"
+        },
+        {
+          "id": "4fbaeea3",
+          "kicker": "意向先锁定",
+          "category": "AI芯片",
+          "title": "英特尔据报获中国云厂商超 200 万颗 AI 芯片采购意向",
+          "body": "[路透社援引三位知情人士](https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html)称，字节跳动、阿里巴巴、腾讯等中国客户已承诺合计购买超过 200 万颗英特尔 Crescent Island（现以 GPU D 系列销售）AI 推理芯片，但一位知情人士称尚未下正式订单，另两位则称主要中国云厂商已下单。英伟达 RTX Pro 5500 对华出货暂停后需求转向英特尔，不过 Crescent Island 量产预计 2027 年二季度、目标年产 100 万颗，200 万颗按此估算需约两到四年交付，更像意向锁定而非即时补货。",
+          "stats": [
+            {
+              "label": "英特尔报价",
+              "value": "8,000–11,000 美元/颗"
+            },
+            {
+              "label": "RTX Pro 5500",
+              "value": "约 11,400 美元"
+            },
+            {
+              "label": "估算价值",
+              "value": "160 亿–220 亿美元"
+            },
+            {
+              "label": "内存",
+              "value": "160GB LPDDR5X"
+            }
+          ],
+          "source_url": "https://www.business-standard.com/world-news/intel-secures-major-ai-chip-commitments-in-china-as-nvidia-falters-126122200619_1.html",
+          "image": "assets/2026-12-24/4fbaeea3.webp"
+        },
         {
           "id": "0d2cc499",
           "kicker": "过期前先用掉",
