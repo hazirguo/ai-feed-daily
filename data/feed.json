@@ -1,11 +1,49 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-25 09:56",
+  "updated_at": "2026-12-25 13:56",
   "days": [
     {
       "date": "2026-12-25",
       "weekday": "周五",
       "items": [
+        {
+          "id": "08dedebd",
+          "kicker": "细节由总统定",
+          "category": "AI政策",
+          "title": "特朗普称将签署芯片出口管制法案",
+          "body": "此前暗示可能否决的特朗普 12 月 24 日[改口表示会签](https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/)，截至当晚尚未签署。他称很多细节由总统决定，要守住顶级芯片、其他芯片仍想卖。",
+          "stats": [
+            {
+              "label": "众议院票数",
+              "value": "331-0"
+            },
+            {
+              "label": "贸易休战延长",
+              "value": "6 个月"
+            }
+          ],
+          "source_url": "https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/",
+          "image": "assets/2026-12-25/08dedebd.jpg"
+        },
+        {
+          "id": "9f1f0f4c",
+          "kicker": "尚待国会立法",
+          "category": "AI 政策",
+          "title": "Altman 提议给 AI 智能设上限",
+          "body": "12 月 23 日，OpenAI CEO Sam Altman [在 X 发帖](https://www.moneycontrol.com/news/business/sam-altman-wants-us-to-cap-ai-capabilities-proposes-new-federal-regulator-14110478.html)，呼吁美国设立专门的联邦机构监管最先进 AI 系统。他的框架为最强系统设共同能力上限，越线前须满足 safety case 要求，最终限制 AI 相对人类的智能程度，以确保人保持控制。",
+          "stats": [
+            {
+              "label": "框架",
+              "value": "五点"
+            },
+            {
+              "label": "同周 EIM-1 暂停",
+              "value": "4 天"
+            }
+          ],
+          "source_url": "https://www.moneycontrol.com/news/business/sam-altman-wants-us-to-cap-ai-capabilities-proposes-new-federal-regulator-14110478.html",
+          "image": "assets/2026-12-25/9f1f0f4c.jpg"
+        },
         {
           "id": "a5fe46f3",
           "kicker": "价格没动",
