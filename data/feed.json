@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-25 13:56",
+  "updated_at": "2026-12-25 17:56",
   "days": [
     {
       "date": "2026-12-25",
       "weekday": "周五",
       "items": [
+        {
+          "id": "856859bf",
+          "kicker": "先改权限",
+          "category": "AI编程",
+          "title": "Antigravity 免费版加入远程智能体",
+          "body": "一个 110 粉丝的中文账号在[12 月 24 日的视频](https://www.instagram.com/reel/DhUFhvBxFUA/)里介绍，Antigravity 免费版已能把任务放到 Google 数据中心运行。默认的 Always proceed (Turbo) 会不经询问执行命令，试用前先把这一档权限改掉。",
+          "stats": [],
+          "source_url": "https://www.instagram.com/reel/DhUFhvBxFUA/",
+          "image": "assets/2026-12-25/856859bf.jpg"
+        },
         {
           "id": "08dedebd",
           "kicker": "细节由总统定",
