@@ -1,7 +1,28 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-24 17:56",
+  "updated_at": "2026-12-25 09:56",
   "days": [
+    {
+      "date": "2026-12-25",
+      "weekday": "周五",
+      "items": [
+        {
+          "id": "a5fe46f3",
+          "kicker": "价格没动",
+          "category": "AI模型",
+          "title": "腾讯混元开源 Hy4.1 flash",
+          "body": "它的 API 价格维持不变，[输入每百万 Tokens 0.5 元、输出 2 元](https://www.163.com/tech/article/LEU0QMH900098IEO.html)。电脑操作在 OSWorld 2.1 上的任务成功率达到 74.9%，比 Hy4 flash 高 6.8 个百分点。",
+          "stats": [
+            {
+              "label": "缓存命中",
+              "value": "0.02 元/百万 Tokens"
+            }
+          ],
+          "source_url": "https://www.163.com/tech/article/LEU0QMH900098IEO.html",
+          "image": "assets/2026-12-25/a5fe46f3.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "weekday": "周四",
