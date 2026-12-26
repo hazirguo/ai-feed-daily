@@ -1,7 +1,71 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-25 17:56",
+  "updated_at": "2026-12-26 13:56",
   "days": [
+    {
+      "date": "2026-12-26",
+      "weekday": "周六",
+      "items": [
+        {
+          "id": "9d44b11c",
+          "kicker": "门槛在机房",
+          "category": "AI模型",
+          "title": "蚂蚁 inclusionAI 开源 Ling-3.3-flash，560B 总参",
+          "body": "12月25日发布的这款原生多模态 MoE 接受文本、图像和视频输入，[ModelBrief 记录](https://modelbrief.app/zh-hant/ling-3-3-flash/)显示它没有官方发布博文、规格以模型卡为准。权重以 MIT 许可免费商用，官方部署配方却要 8×H200/B200 或 4×GB300。",
+          "stats": [
+            {
+              "label": "每 token 激活",
+              "value": "25B"
+            },
+            {
+              "label": "上下文",
+              "value": "1M（1,048,576 token）"
+            },
+            {
+              "label": "FP8 权重",
+              "value": "566.7GB"
+            },
+            {
+              "label": "API 每百万 token",
+              "value": "输入 ¥2.20 / 缓存读 ¥0.22 / 输出 ¥8.80"
+            },
+            {
+              "label": "AA 指数（厂商转引）",
+              "value": "41 分"
+            }
+          ],
+          "source_url": "https://modelbrief.app/zh-hant/ling-3-3-flash/",
+          "image": "assets/2026-12-26/9d44b11c.webp"
+        },
+        {
+          "id": "5dff159f",
+          "kicker": "两本账",
+          "category": "AI算力",
+          "title": "定制 ASIC 合计占已公布算力过半",
+          "body": "摩根大通 12 月版《AI Tracker》把全球主要前沿 AI 实验室已公开宣布、计划 2026 年及以后部署的算力协议[加总到约 43.86GW](https://finance.biggo.com/news/c7f8d6f7-2d4e-4ea1-a146-45dd1966f3b6)，英伟达仍是单一最大供应商。博通定制芯片、亚马逊 Trainium 与谷歌 TPU 合计已过半，但这是计划部署容量的账，不能当作当前出货或收入份额读。",
+          "stats": [
+            {
+              "label": "英伟达 GPU",
+              "value": "12.11GW / 28%"
+            },
+            {
+              "label": "ASIC 三线合计",
+              "value": "约 23GW / 约 52.4%"
+            },
+            {
+              "label": "博通 / AMD",
+              "value": "10GW / 8GW"
+            },
+            {
+              "label": "英伟达 2025 年已出货份额",
+              "value": "65%–75%"
+            }
+          ],
+          "source_url": "https://finance.biggo.com/news/c7f8d6f7-2d4e-4ea1-a146-45dd1966f3b6",
+          "image": "assets/2026-12-26/5dff159f.jpg"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "weekday": "周五",
