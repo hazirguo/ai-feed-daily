@@ -1,11 +1,38 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-26 13:56",
+  "updated_at": "2026-12-27 06:57",
   "days": [
     {
       "date": "2026-12-26",
       "weekday": "周六",
       "items": [
+        {
+          "id": "d945746f",
+          "kicker": "整机即沙箱",
+          "category": "AI智能体",
+          "title": "t3os 是给智能体的早期 alpha 操作系统",
+          "body": "[t3os 基于 Ubuntu 26.04](https://github.com/pingdotgg/t3os)，把闲置 x86 电脑变成只跑 Claude Code、Codex 和 T3 Code 的无头机器。它的隔离边界是整台机器，sudo 免密且磁盘不加密，所以只能拿不登录个人账号的备用机来试。",
+          "stats": [
+            {
+              "label": "版本",
+              "value": "Alpha 0.0.6"
+            },
+            {
+              "label": "最低内存",
+              "value": "8 GB"
+            },
+            {
+              "label": "最低硬盘",
+              "value": "128 GB"
+            },
+            {
+              "label": "协议",
+              "value": "MIT"
+            }
+          ],
+          "source_url": "https://github.com/pingdotgg/t3os",
+          "image": "assets/2026-12-26/d945746f.png"
+        },
         {
           "id": "9d44b11c",
           "kicker": "门槛在机房",
