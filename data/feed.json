@@ -1,7 +1,71 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-27 06:57",
+  "updated_at": "2026-12-27 13:56",
   "days": [
+    {
+      "date": "2026-12-27",
+      "weekday": "周日",
+      "items": [
+        {
+          "id": "1c43dca0",
+          "kicker": "从部门规章到专门立法",
+          "category": "AI政策",
+          "title": "中国人工智能法草案将首次提请审议",
+          "body": "国务院提出的人工智能法草案已列入[全国人大常委会会议](https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/)议程，会议将于 12 月 28 日至 31 日在北京举行。草案全文尚未公布，而首次审议离表决也还有距离：按《立法法》，法律案一般经三次常委会会议审议后才交付表决。",
+          "stats": [
+            {
+              "label": "审议日期",
+              "value": "12 月 28–31 日"
+            },
+            {
+              "label": "委员长会议",
+              "value": "12 月 21 日"
+            },
+            {
+              "label": "公开征求意见",
+              "value": "一般不少于 30 日"
+            }
+          ],
+          "source_url": "https://capitaltimes.asia/tech/ai/china-draft-ai-law-npc-december-session-data-rules/",
+          "image": "assets/2026-12-27/1c43dca0.jpg"
+        },
+        {
+          "id": "ebe406a4",
+          "kicker": "堆叠绕约束",
+          "category": "AI芯片",
+          "title": "「天胜一号」样片点亮，未公布实测算力",
+          "body": "新紫光集团[12月26日宣布](https://feng.ifeng.com/c/8zAnAYYqYWV)，旗下智遨通的3D近存GPGPU「天胜一号」已于12月23日在天津点亮，测试科目全部通过。厂商称这条路线可用相对成熟工艺、不依赖HBM3/HBM4绕开大模型推理的「存储墙」，实测算力与访存带宽却都未公布。",
+          "stats": [
+            {
+              "label": "点亮样品",
+              "value": "4层DRAM + 2层逻辑芯片"
+            },
+            {
+              "label": "架构上限",
+              "value": "最高8层垂直堆叠（厂商口径）"
+            },
+            {
+              "label": "单芯容量最高",
+              "value": "120GB（厂商口径）"
+            },
+            {
+              "label": "等效逻辑面积",
+              "value": "超过2500mm²（厂商口径）"
+            },
+            {
+              "label": "单颗高速信号",
+              "value": "超过52万条（厂商披露）"
+            },
+            {
+              "label": "未公布",
+              "value": "功耗、制程、良率、量产时间表"
+            }
+          ],
+          "source_url": "https://feng.ifeng.com/c/8zAnAYYqYWV",
+          "image": "assets/2026-12-27/ebe406a4.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "weekday": "周六",
