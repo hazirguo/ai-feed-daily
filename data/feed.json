@@ -1,7 +1,23 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-28 08:57",
+  "updated_at": "2026-12-28 10:57",
   "days": [
+    {
+      "date": "2026-12-28",
+      "weekday": "周一",
+      "items": [
+        {
+          "id": "47f32771",
+          "kicker": "只搜圈中那块",
+          "category": "AI搜索",
+          "title": "DeepSeek Search API 新增图片搜索",
+          "body": "12月25日，[DeepSeek 给 Search API 加上了图片搜索](https://api-docs.deepseek.com/zh-cn/updates/)。以图搜图时可以只圈定图片中的指定区域，不必拿整张图去比。",
+          "stats": [],
+          "source_url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "image": "assets/2026-12-28/47f32771.png"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "weekday": "周日",
