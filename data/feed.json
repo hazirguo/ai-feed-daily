@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-27 15:57",
+  "updated_at": "2026-12-28 08:57",
   "days": [
     {
       "date": "2026-12-27",
       "weekday": "周日",
       "items": [
+        {
+          "id": "fc96ac84",
+          "kicker": "独立广场退潮",
+          "category": "AI智能体",
+          "title": "大厂集体关停Agent，AI智能体开始淘汰赛",
+          "body": "百度文心智能体平台将于[12月31日停止运营](https://www.jiemian.com/article/15486851.html)，平台上原有的智能体、插件、工作流和知识库将无法继续使用。相关能力会整合进数字人平台百度一镜，独立造Bot的入口正在让位给现成产品里的任务能力。",
+          "stats": [],
+          "source_url": "https://www.jiemian.com/article/15486851.html",
+          "image": "assets/2026-12-27/fc96ac84.png"
+        },
         {
           "id": "2a459409",
           "kicker": "窗下有台机器",
