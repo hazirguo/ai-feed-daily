@@ -1,11 +1,26 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-28 13:57",
+  "updated_at": "2026-12-29 06:57",
   "days": [
     {
       "date": "2026-12-28",
       "weekday": "周一",
       "items": [
+        {
+          "id": "6c508de3",
+          "kicker": "循环归云，执行归你",
+          "category": "AI智能体",
+          "title": "AWS 推出 Bedrock Managed Agents for OpenAI 预览版",
+          "body": "[Amazon Bedrock Managed Agents for OpenAI](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/) 在 Bedrock 上运行 Codex harness 和会话状态，命令与本地工具仍在你控制的计算环境里执行。请求改用 IAM 授权并以 SigV4 签名，不再靠 OpenAI API key。",
+          "stats": [
+            {
+              "label": "预览期 BMA 费用",
+              "value": "无单独收费"
+            }
+          ],
+          "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "image": "assets/2026-12-28/6c508de3.png"
+        },
         {
           "id": "2e879ba3",
           "kicker": "把一家写出授权",
