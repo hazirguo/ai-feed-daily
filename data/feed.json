@@ -1,11 +1,49 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-28 10:57",
+  "updated_at": "2026-12-28 13:57",
   "days": [
     {
       "date": "2026-12-28",
       "weekday": "周一",
       "items": [
+        {
+          "id": "2e879ba3",
+          "kicker": "把一家写出授权",
+          "category": "AI开源",
+          "title": "「No Claude」许可证扩散至 17,212 个仓库",
+          "body": "追踪站 MITNC.fyi 统计，12 月 28 日 GitHub 上已有 [17,212 个公开项目采用 MITNC 许可证](https://eigenradar.com/en/ai/briefs/2026-12-28/chinese-companies-no-claude-licence-anthropic/)，另有 1,101 个项目试用后又撤下。起因是 Anthropic 12 月 18 日宣布，下一代 Claude Opus 将阻止外部用户用 Claude 做大语言模型预训练研究、内部研究模型不受限；次日上线的 MITNC-1.0 沿用 MIT 框架，却把 Anthropic 及其关联方、Claude 系列产品与爬虫列为被排除方，禁止其访问、抓取、训练、评测或生成合成数据，对被排除方的再许可一律无效，非被排除用户仍可为自身目的使用 Claude。中国团队已经跟进：蚂蚁集团 inclusionAI 12 月 22 日把表格基础模型 RefineICL-2 的代码、两个模型检查点与技术报告等资产以 MITNC-1.0 发布，但这不是蚂蚁全公司政策，其 12 月其他发布未带此条款。上海原点星辉 12 月 24 日在决策模型推理引擎 StartLux-Prism v1.1 的自有非商业许可证中嵌入 MITNC-1.0 的排除条款，[被中国媒体称为国内首家官方采用的 AI 企业](https://news.sina.cn/bignews/insight/2026-12-27/detail-inkfpnmr6048479.d.html)，尽管蚂蚁 inclusionAI 的采用日期在 12 月 22 日、更早。这波反制的象征意义大于可执行性。按开源促进会（OSI）定义，许可证不得歧视任何个人或群体，MITNC 因此属于「源码可用」而非严格开源，且[未经任何法庭检验](https://www.llms.blog/posts/ant-group-puts-a-no-claude-clause-on-an-open-model-17-132-repos-now-use-it)；它能否约束 Anthropic，取决于能否证明其实际复制或摄入了受保护代码，对黑盒训练与已抓取数据难以举证，此前已按 MIT 发布过的旧版本对 Anthropic 依然自由。无需法庭的实际杠杆，是尊重许可证元数据的抓取与数据集会把 MITNC 仓库排除在外；随后发布的 MITNC-1.1 更名「MIT + No Capture」，已从点名 Anthropic 转向按行为排除。",
+          "stats": [
+            {
+              "label": "采用仓库",
+              "value": "17,212 个（12 月 28 日，MITNC.fyi 口径）"
+            },
+            {
+              "label": "许可证上线",
+              "value": "12 月 19 日"
+            }
+          ],
+          "source_url": "https://eigenradar.com/en/ai/briefs/2026-12-28/chinese-companies-no-claude-licence-anthropic/",
+          "image": "assets/2026-12-28/2e879ba3.png"
+        },
+        {
+          "id": "fb1a6444",
+          "kicker": "数学题也设防",
+          "category": "AI安全",
+          "title": "Gemini Carbon 与 Neon 新增密码分析护栏",
+          "body": "继网络攻击与 CBRN 滥用之后，安全边界这次划到了纯数学层面，Google DeepMind 12 月 27 日宣布已开始在 Gemini Carbon 与 Neon 上[部署密码分析专用护栏](https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/)，针对破解广泛使用的密码方案、削弱密码学硬度假设，以及以影响密码学的方式缩小计算复杂性类差距的[三类请求](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)。迁移到后量子密码等防御性工作仍放行，但 Google 承认护栏可能带来不必要的拒绝。",
+          "stats": [
+            {
+              "label": "覆盖模型",
+              "value": "2 个（Carbon、Neon）"
+            },
+            {
+              "label": "NSA 等建议迁移后量子加密",
+              "value": "12 月 2 日"
+            }
+          ],
+          "source_url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+          "image": "assets/2026-12-28/fb1a6444.webp"
+        },
         {
           "id": "47f32771",
           "kicker": "只搜圈中那块",
