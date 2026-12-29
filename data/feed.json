@@ -1,11 +1,49 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-29 11:56",
+  "updated_at": "2026-12-29 13:56",
   "days": [
     {
       "date": "2026-12-29",
       "weekday": "周二",
       "items": [
+        {
+          "id": "879228c1",
+          "kicker": "宣称已证，核查未完",
+          "category": "AI研究",
+          "title": "OpenAI 宣称证明 BSD 猜想完整公式",
+          "body": "OpenAI 于 12 月 27 日将标注日期为 12 月 25 日的手稿及 Lean 4 形式化证明[合并进公开仓库 openai/math](https://www.datastudios.org/post/openai-full-birch-swinnerton-dyer-proof-claim-8-papers-lean)，宣称证明了数域上阿贝尔簇的完整 Birch and Swinnerton-Dyer（BSD）公式。截至 12 月 27 日的更新，MIT 数学家 Andrew Sutherland 的独立机器核查中，命题陈述比对与 Lean 内核复核仍在运行，[尚无数学家公开发表对手稿的评审](https://thewhitereport.com/f/claimed-in-full-checked-in-part/)。",
+          "stats": [
+            {
+              "label": "手稿",
+              "value": "8 篇"
+            },
+            {
+              "label": "页数（外部统计）",
+              "value": "2,478 页"
+            },
+            {
+              "label": "机器检查（12月27日）",
+              "value": "70/88 项已通过"
+            }
+          ],
+          "source_url": "https://www.datastudios.org/post/openai-full-birch-swinnerton-dyer-proof-claim-8-papers-lean",
+          "image": "assets/2026-12-29/879228c1.jpg"
+        },
+        {
+          "id": "a662eacd",
+          "kicker": "宣誓声明公开",
+          "category": "AI安全",
+          "title": "7名研究人员宣誓声明公开，指控AI公司降低安全标准",
+          "body": "据[路透社12月28日报道](https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/)，罗德岛、肯塔基、新罕布什尔、新墨西哥四州总检察长本月公开提交了7名现任或前任AI研究人员的宣誓声明，涉及OpenAI、Anthropic和Meta等公司的安全实践。声明是为支持12月提起的诉讼而提交，该诉讼指控相关公司违反公共滋扰法、从事「极度危险」活动，要求法院在独立程序确认安全前禁止开发或发布更先进模型。声明称，公司豁免安全审查、未能建立有意义的防间谍保障，并悄悄退回难以兑现的承诺；一名Anthropic前员工称，CEO Dario Amodei曾在公司文件中形容一项内部安全标准「靠发卡和胶带撑着」，Anthropic拒绝就该说法置评。一名OpenAI前员工称，一名安全研究员曾内部发帖称即将发布的GPT-5.6 Sol是「OpenAI迄今发布的最不对齐模型」，之后被告知该帖是其未获晋升的部分原因；OpenAI否认该指控，并称该研究员已于10月1日获晋升，路透社表示无法确认该研究员身份。OpenAI与Anthropic大体否认曾为赶发布忽视安全关切或未回应合理的内部批评，Meta拒绝置评。这些是诉讼一方的宣誓声明，在伪证处罚下作出，但不是法院裁决，内容也未经法院认定。路透社表示无法独立核实声明内容的准确性，也无法确定总检察长如何挑选这7名研究人员；声明是研究人员回应总检察长的民事调查要求（类似行政传票）而作出的。",
+          "stats": [
+            {
+              "label": "提交方",
+              "value": "4个州总检察长"
+            }
+          ],
+          "source_url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+          "image": ""
+        },
         {
           "id": "91757a60",
           "kicker": "显存先砍近半",
