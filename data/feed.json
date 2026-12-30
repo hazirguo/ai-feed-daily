@@ -1,11 +1,61 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-30 12:56",
+  "updated_at": "2026-12-30 13:56",
   "days": [
     {
       "date": "2026-12-30",
       "weekday": "周三",
       "items": [
+        {
+          "id": "10b2da76",
+          "kicker": "只给倍数",
+          "category": "AI芯片",
+          "title": "摩尔线程发布旗舰 GPU MTT S6000",
+          "body": "12月29日，摩尔线程在北京 MDC 2026 上[发布 S6000 等十余款新品](https://www.163.com/dy/article/LFAUNSE60511838M.html)，并称「庐山工程」已打通从芯片设计到智算集群的全链条国产化。只是 S6000 仍只公布相对上一代的倍数，制程、完整绝对规格、价格与量产交付时间均未披露，性能数字全是厂商口径，未经第三方独立实测。",
+          "stats": [
+            {
+              "label": "S6000 AI 算力（厂商口径）",
+              "value": "上一代 S5000 的 3 倍"
+            },
+            {
+              "label": "MTT C256 整机算力（厂商口径）",
+              "value": "610 PFLOPS"
+            },
+            {
+              "label": "夸娥 3.0 方案算力",
+              "value": "240 EFLOPS"
+            }
+          ],
+          "source_url": "https://www.163.com/dy/article/LFAUNSE60511838M.html",
+          "image": "assets/2026-12-30/10b2da76.jpg"
+        },
+        {
+          "id": "2e091f60",
+          "kicker": "反对，却放行",
+          "category": "AI政策",
+          "title": "特朗普改口不签字，对华芯片管制法仍将于1月1日自动生效",
+          "body": "12月27日，特朗普称法案“没有必要”且严重损害美中关系，推翻了12月24日打算签字的说法，但他明确不会否决，法案仍将[自动成为法律](https://www.businesstoday.in/amp/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28)。成文法把对华先进芯片限制的刚性抬高一档，[远程算力规则](https://www.jdsupra.com/legalnews/u-s-congress-passes-the-export-controls-9863753/)与北京警告的反制是接下来两个看点。",
+          "stats": [
+            {
+              "label": "众议院票数",
+              "value": "331比0"
+            },
+            {
+              "label": "远程算力规则",
+              "value": "成法后60日内"
+            },
+            {
+              "label": "民事处罚上限",
+              "value": "120万美元或交易额4倍"
+            },
+            {
+              "label": "诉讼时效",
+              "value": "5年延至10年"
+            }
+          ],
+          "source_url": "https://www.businesstoday.in/amp/world/story/trump-refuses-to-sign-china-chip-export-control-bill-but-will-let-it-become-law-without-veto-575815-2026-12-28",
+          "image": ""
+        },
         {
           "id": "cf4c42cd",
           "kicker": "凭据成了入口",
