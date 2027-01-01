@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2026-12-31 13:57",
+  "updated_at": "2027-01-01 11:58",
   "days": [
     {
       "date": "2026-12-31",
       "weekday": "周四",
       "items": [
+        {
+          "id": "0bc4fec8",
+          "kicker": "冷专家进磁盘",
+          "category": "AI推理",
+          "title": "llama.cpp v1.3.0 新增 GLM-5.4 与 MiniCPM-o 5.5 支持",
+          "body": "[llama.cpp v1.3.0](https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0) 的 MoE 缓存新增磁盘主机层与自动 --moe-cache-fit，冷专家有了显存和内存之外的落点。服务端还加了持久化磁盘提示缓存，提示缓存不再只活在进程里。",
+          "stats": [],
+          "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+          "image": "assets/2026-12-31/0bc4fec8.png"
+        },
         {
           "id": "3a11ff03",
           "kicker": "供应商放贷",
