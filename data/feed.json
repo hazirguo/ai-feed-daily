@@ -1,7 +1,102 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2027-01-01 11:58",
+  "updated_at": "2027-01-01 13:56",
   "days": [
+    {
+      "date": "2027-01-01",
+      "weekday": "周五",
+      "items": [
+        {
+          "id": "021cd11c",
+          "kicker": "缓存全命中时",
+          "category": "AI推理",
+          "title": "Atlas 650E 单卡解码 DeepSeek-V4.1-Flash 突破 5000 tokens/s",
+          "body": "这组数字是在 TPOT 不超过 20 毫秒、KV Cache 命中率 100% 的条件下测得的，128K 输入、1K 输出时单卡纯解码为 [5078 tokens/s](https://www.ithome.com/1/050/668.htm)。华为已提供面向测试验证的 POC 版本镜像，相关算子与框架优化将持续合入 vLLM-Ascend 上游主干。",
+          "stats": [
+            {
+              "label": "16K 输入纯解码",
+              "value": "5237 tokens/s"
+            },
+            {
+              "label": "128K 纯解码提升",
+              "value": "61.7%"
+            }
+          ],
+          "source_url": "https://www.ithome.com/1/050/668.htm",
+          "image": "assets/2027-01-01/021cd11c.jpg"
+        },
+        {
+          "id": "466a7f5b",
+          "kicker": "边聊边改主意",
+          "category": "AI模型",
+          "title": "Qwen-Audio-4 三款语音模型只走 API，Live 待机半价",
+          "body": "模型 2026 年 12 月 30 日上架阿里云百炼/QwenCloud，通义千问团队 12 月 31 日[正式对外发布](https://www.rtecommunity.dev/t/t_lgu5H3MLecwPWv)实时交互 Live、语音识别 ASR、语音合成 TTS 三款专项模型，全部通过 API 提供服务，未开放权重，也没有技术报告。Live 是原生全双工，前台边听边说、可被随时打断，后台并行跑推理和 Agent 任务，你能在任务执行中补充、修改或取消，空闲时切到待机模式只收半价。",
+          "stats": [
+            {
+              "label": "Live 计费（百炼北京地域）",
+              "value": "正常 0.18 元/分钟，待机 0.09 元/分钟，后台推理 token 另计"
+            },
+            {
+              "label": "TTS 语种",
+              "value": "138 种语言，音色与说话风格分开控制"
+            },
+            {
+              "label": "TTS 榜单（Artificial Analysis）",
+              "value": "英文自带音色、指定音色双榜第一，普通话指定音色第三"
+            },
+            {
+              "label": "ASR 语种（厂商口径）",
+              "value": "153 种语言，说话人分离与时间戳，流式版实时分角色转写"
+            },
+            {
+              "label": "ASR 榜单（Artificial Analysis）",
+              "value": "2026 年 12 月 31 日非流式转写 WER 1.58% 第一，略胜 Seed ASR 2.5 的 1.59%"
+            },
+            {
+              "label": "后训练芯片（厂商称）",
+              "value": "部分后训练跑在自研平头哥真武 810 芯片上"
+            }
+          ],
+          "source_url": "https://www.rtecommunity.dev/t/t_lgu5H3MLecwPWv",
+          "image": ""
+        },
+        {
+          "id": "1e6e4b9d",
+          "kicker": "同分更省",
+          "category": "AI模型",
+          "title": "Grok 5 封闭 Beta 主打低成本",
+          "body": "SpaceX Super Intelligence（原 xAI）于 2026 年 12 月 31 日开放 Grok 5 [封闭 Beta](https://www.techpulsenews.tech/articles/spacexsi-grok-5-beta-1-8t-looped-transformer-artificial-analysis-60)，API 仅限受邀企业团队，正式发布日期未公布。第三方榜单 Artificial Analysis 给它 60 分，high 推理档每任务 2.98 美元的成本才是它真正想打的那张牌。",
+          "stats": [
+            {
+              "label": "对照（第三方榜单）",
+              "value": "Claude Opus 5.6 为 65 分"
+            },
+            {
+              "label": "访问范围",
+              "value": "据报道 Ultra 订阅用户与受邀测试者可用"
+            },
+            {
+              "label": "API Beta 价 / 百万 token",
+              "value": "输入 1 美元、缓存输入 0.10 美元、输出 3 美元（标价半价）"
+            },
+            {
+              "label": "长上下文计价",
+              "value": "prompt 达 25.6 万 token 起，整单双倍价"
+            },
+            {
+              "label": "上下文窗口",
+              "value": "开发者文档列 57.6 万 token；厂商称 Beta 后提供 100 万 token"
+            },
+            {
+              "label": "规模（厂商/报道口径）",
+              "value": "1.8 万亿参数 looped transformer，约 100 万亿 token 训练"
+            }
+          ],
+          "source_url": "https://www.techpulsenews.tech/articles/spacexsi-grok-5-beta-1-8t-looped-transformer-artificial-analysis-60",
+          "image": "assets/2027-01-01/1e6e4b9d.webp"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "weekday": "周四",
