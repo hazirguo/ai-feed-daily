@@ -1,11 +1,21 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2027-01-02 13:57",
+  "updated_at": "2027-01-02 17:55",
   "days": [
     {
       "date": "2027-01-02",
       "weekday": "周六",
       "items": [
+        {
+          "id": "21577089",
+          "kicker": "优惠价到期",
+          "category": "AI定价",
+          "title": "Gemini 3.8 与 3.6 Flash API 价格翻倍",
+          "body": "两款 Flash 从 1 月 1 日起[标准档价格翻倍](https://appdevelopermagazine.com/gemini-api-pricing-doubles/)，每百万输入 token 1.50 美元、输出 7.50 美元。能等的工作切到 Batch 或 Flex，正好回到 12 月的标准档价钱。",
+          "stats": [],
+          "source_url": "https://appdevelopermagazine.com/gemini-api-pricing-doubles/",
+          "image": "assets/2027-01-02/21577089.png"
+        },
         {
           "id": "3b6579a6",
           "kicker": "先有基座",
