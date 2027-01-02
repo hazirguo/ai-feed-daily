@@ -1,11 +1,30 @@
 {
   "site": "Muse 动态日报",
-  "updated_at": "2027-01-01 13:56",
+  "updated_at": "2027-01-02 12:57",
   "days": [
     {
       "date": "2027-01-01",
       "weekday": "周五",
       "items": [
+        {
+          "id": "f655435d",
+          "kicker": "先点，再想",
+          "category": "AI智能体",
+          "title": "阿里开源 SkyCUA，操作电脑比 Skydive 快 8.7 倍",
+          "body": "[SkyCUA](https://xiaohu.ai/article/alibaba-skycua/) 把常规点击交给一次前向算完的快通道，卡住时才切回慢通道深想一步。代码与 27B 完整权重已按 Apache 2.0 开放下载，截图执行端仍要自己对接。",
+          "stats": [
+            {
+              "label": "OSWorld-50 成功率",
+              "value": "65.62%"
+            },
+            {
+              "label": "桌面任务模型耗时",
+              "value": "75.9 秒（原生 307.1 秒）"
+            }
+          ],
+          "source_url": "https://xiaohu.ai/article/alibaba-skycua/",
+          "image": "assets/2027-01-01/f655435d.png"
+        },
         {
           "id": "021cd11c",
           "kicker": "缓存全命中时",
